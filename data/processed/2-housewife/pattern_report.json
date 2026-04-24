@@ -1,0 +1,532 @@
+{
+  "simulation_id": "0abaac80",
+  "resident_profile": "### 人物档案\n\n1. **基本个人信息**\n   - 姓名：陈雅琴\n   - 年龄：38岁\n   - 性别：女性\n   - 职业：全职太太\n   - 家庭角色：家庭主妇，负责日常家务以及照顾家庭成员\n\n2. **生活方式和行为习惯**\n   - 陈雅琴每天早晨6点起床，使用客厅的跑步机进行晨跑锻炼，以保持体型和健康。\n   - 她热爱烹饪，尤其喜欢尝试新菜谱。每周会有两天专门用来制作复杂的菜肴，享受美食的同时也为家人带来惊喜。\n   - 闲暇时，陈雅琴喜欢阅读，特别是心理学和育儿类的书籍，这使她在孩子的教育上有更多的心得和方法。\n\n3. **在家中的活动习惯**\n   - **卫生间**：每天早晚各一次用于日常护理，注重个人护理的她还会定期进行皮肤保养。\n   - **厨房**：作为家中的主要厨师，雅琴每天至少会在这里待上两个小时，准备家庭的三餐。\n   - **次卧**：次卧主要用于家人的居住和休息，同时被她利用为一个安静的阅读和学习空间。孩子通常在这里完成作业，而她则在书桌前进行个人阅读。\n   - **主卧**：主卧是她的私人空间，晚上9点左右，她会在这里享受一段独处时光，通常是阅读或者整理当天的事务。\n   - **餐厅**：这里是家庭聚餐和交流的中心。每天的晚餐时间是雅琴与家人互动的重要时刻，她会精心布置餐桌。\n   - **客厅**：客厅则是她放松的地方，早晨她会在这里晨跑，偶尔午后会在沙发上小憩，或者与朋友在茶几旁喝茶聊天。\n\n陈雅琴性格开朗，乐于助人，但偶尔也会因为家务琐事感到压力。她努力在家庭与个人生活间找到平衡，虽然偶有疲惫，但她始终以家庭为重，力求和谐美满。她对孩子的成长非常关注，常常会在次卧的学习空间陪伴孩子，确保他们在一个良好的环境中学习成长。\n",
+  "activity_count": 16,
+  "event_count": 46,
+  "action_step_count": 142,
+  "timeline": [
+    "06:00-06:28 [morning   ] 晨跑            (客厅, 28.5min)",
+    "06:28-06:56 [morning   ] 早间护理          (卫生间, 28.5min)",
+    "06:56-07:53 [morning   ] 准备早餐          (厨房, 56.8min)",
+    "07:53-08:22 [morning   ] 家庭早餐          (餐厅, 28.8min)",
+    "08:22-09:51 [morning   ] 阅读学习          (次卧, 89.3min)",
+    "09:51-11:11 [morning   ] 家务整理          (各个房间, 79.9min)",
+    "11:11-12:06 [noon      ] 午餐准备          (厨房, 55.2min)",
+    "12:06-12:34 [noon      ] 午餐时间          (餐厅, 27.1min)",
+    "12:34-13:33 [noon      ] 午后小憩          (客厅, 59.1min)",
+    "13:33-15:02 [noon      ] 下午阅读          (次卧, 89.2min)",
+    "15:02-16:53 [afternoon ] 准备晚餐          (厨房, 111.6min)",
+    "16:53-17:49 [afternoon ] 晚餐时间          (餐厅, 55.3min)",
+    "17:49-19:16 [afternoon ] 家庭陪伴          (次卧, 86.8min)",
+    "19:16-19:43 [evening   ] 晚间护理          (卫生间, 27.0min)",
+    "19:43-21:12 [evening   ] 独处时光          (主卧, 89.4min)",
+    "21:12-05:12 [evening   ] 就寝时间          (主卧, 479.9min)"
+  ],
+  "activity_sequence": [
+    {
+      "activity_id": "activity_001",
+      "activity_name": "晨跑",
+      "activity_type": "运动",
+      "room": "客厅",
+      "time_slot": "morning",
+      "start_time": "06:00",
+      "end_time": "06:28",
+      "duration_min": 28.5,
+      "event_names": [
+        "准备晨跑",
+        "进行晨跑",
+        "结束晨跑"
+      ],
+      "event_types": [
+        "准备阶段",
+        "锻炼阶段",
+        "结束阶段"
+      ]
+    },
+    {
+      "activity_id": "activity_002",
+      "activity_name": "早间护理",
+      "activity_type": "护理",
+      "room": "卫生间",
+      "time_slot": "morning",
+      "start_time": "06:28",
+      "end_time": "06:56",
+      "duration_min": 28.5,
+      "event_names": [
+        "洗漱",
+        "皮肤保养"
+      ],
+      "event_types": [
+        "护理阶段"
+      ]
+    },
+    {
+      "activity_id": "activity_003",
+      "activity_name": "准备早餐",
+      "activity_type": "烹饪",
+      "room": "厨房",
+      "time_slot": "morning",
+      "start_time": "06:56",
+      "end_time": "07:53",
+      "duration_min": 56.8,
+      "event_names": [
+        "准备早餐材料",
+        "烹饪早餐",
+        "清理厨房"
+      ],
+      "event_types": [
+        "准备阶段",
+        "烹饪阶段",
+        "清理阶段"
+      ]
+    },
+    {
+      "activity_id": "activity_004",
+      "activity_name": "家庭早餐",
+      "activity_type": "用餐",
+      "room": "餐厅",
+      "time_slot": "morning",
+      "start_time": "07:53",
+      "end_time": "08:22",
+      "duration_min": 28.8,
+      "event_names": [
+        "布置餐桌",
+        "家庭用餐",
+        "清理餐具"
+      ],
+      "event_types": [
+        "准备阶段",
+        "用餐阶段",
+        "清理阶段"
+      ]
+    },
+    {
+      "activity_id": "activity_005",
+      "activity_name": "阅读学习",
+      "activity_type": "学习",
+      "room": "次卧",
+      "time_slot": "morning",
+      "start_time": "08:22",
+      "end_time": "09:51",
+      "duration_min": 89.3,
+      "event_names": [
+        "选择书籍",
+        "深度阅读",
+        "总结笔记"
+      ],
+      "event_types": [
+        "准备阶段",
+        "阅读阶段",
+        "总结阶段"
+      ]
+    },
+    {
+      "activity_id": "activity_006",
+      "activity_name": "家务整理",
+      "activity_type": "家务",
+      "room": "各个房间",
+      "time_slot": "morning",
+      "start_time": "09:51",
+      "end_time": "11:11",
+      "duration_min": 79.9,
+      "event_names": [
+        "整理次卧",
+        "卫生间清洁",
+        "整理主卧",
+        "客厅清洁",
+        "厨房整理"
+      ],
+      "event_types": [
+        "整理阶段",
+        "清洁阶段"
+      ]
+    },
+    {
+      "activity_id": "activity_007",
+      "activity_name": "午餐准备",
+      "activity_type": "烹饪",
+      "room": "厨房",
+      "time_slot": "noon",
+      "start_time": "11:11",
+      "end_time": "12:06",
+      "duration_min": 55.2,
+      "event_names": [
+        "准备午餐食材",
+        "午餐烹饪",
+        "午餐餐具整理"
+      ],
+      "event_types": [
+        "准备阶段",
+        "烹饪阶段",
+        "整理阶段"
+      ]
+    },
+    {
+      "activity_id": "activity_008",
+      "activity_name": "午餐时间",
+      "activity_type": "用餐",
+      "room": "餐厅",
+      "time_slot": "noon",
+      "start_time": "12:06",
+      "end_time": "12:34",
+      "duration_min": 27.1,
+      "event_names": [
+        "餐桌布置",
+        "家庭午餐",
+        "午餐整理"
+      ],
+      "event_types": [
+        "准备阶段",
+        "用餐阶段",
+        "整理阶段"
+      ]
+    },
+    {
+      "activity_id": "activity_009",
+      "activity_name": "午后小憩",
+      "activity_type": "休息",
+      "room": "客厅",
+      "time_slot": "noon",
+      "start_time": "12:34",
+      "end_time": "13:33",
+      "duration_min": 59.1,
+      "event_names": [
+        "午后小憩"
+      ],
+      "event_types": [
+        "休息阶段"
+      ]
+    },
+    {
+      "activity_id": "activity_010",
+      "activity_name": "下午阅读",
+      "activity_type": "学习",
+      "room": "次卧",
+      "time_slot": "noon",
+      "start_time": "13:33",
+      "end_time": "15:02",
+      "duration_min": 89.2,
+      "event_names": [
+        "阅读准备",
+        "心理学书籍阅读",
+        "育儿书籍阅读",
+        "阅读结束整理"
+      ],
+      "event_types": [
+        "准备阶段",
+        "学习阶段",
+        "整理阶段"
+      ]
+    },
+    {
+      "activity_id": "activity_011",
+      "activity_name": "准备晚餐",
+      "activity_type": "烹饪",
+      "room": "厨房",
+      "time_slot": "afternoon",
+      "start_time": "15:02",
+      "end_time": "16:53",
+      "duration_min": 111.6,
+      "event_names": [
+        "准备食材",
+        "烹饪晚餐",
+        "摆盘与布置餐桌",
+        "整理厨房"
+      ],
+      "event_types": [
+        "准备阶段",
+        "烹饪阶段",
+        "整理阶段"
+      ]
+    },
+    {
+      "activity_id": "activity_012",
+      "activity_name": "晚餐时间",
+      "activity_type": "用餐",
+      "room": "餐厅",
+      "time_slot": "afternoon",
+      "start_time": "16:53",
+      "end_time": "17:49",
+      "duration_min": 55.3,
+      "event_names": [
+        "准备餐桌",
+        "享用晚餐",
+        "餐后整理"
+      ],
+      "event_types": [
+        "准备阶段",
+        "用餐阶段",
+        "整理阶段"
+      ]
+    },
+    {
+      "activity_id": "activity_013",
+      "activity_name": "家庭陪伴",
+      "activity_type": "陪伴",
+      "room": "次卧",
+      "time_slot": "afternoon",
+      "start_time": "17:49",
+      "end_time": "19:16",
+      "duration_min": 86.8,
+      "event_names": [
+        "陪伴孩子学习",
+        "家庭互动与交流"
+      ],
+      "event_types": [
+        "学习指导",
+        "交流阶段"
+      ]
+    },
+    {
+      "activity_id": "activity_014",
+      "activity_name": "晚间护理",
+      "activity_type": "护理",
+      "room": "卫生间",
+      "time_slot": "evening",
+      "start_time": "19:16",
+      "end_time": "19:43",
+      "duration_min": 27.0,
+      "event_names": [
+        "晚间洗漱",
+        "皮肤保养",
+        "整理卫生间"
+      ],
+      "event_types": [
+        "个人护理",
+        "整理阶段"
+      ]
+    },
+    {
+      "activity_id": "activity_015",
+      "activity_name": "独处时光",
+      "activity_type": "休息",
+      "room": "主卧",
+      "time_slot": "evening",
+      "start_time": "19:43",
+      "end_time": "21:12",
+      "duration_min": 89.4,
+      "event_names": [
+        "阅读书籍",
+        "整理当天事务"
+      ],
+      "event_types": [
+        "个人阅读",
+        "事务整理"
+      ]
+    },
+    {
+      "activity_id": "activity_016",
+      "activity_name": "就寝时间",
+      "activity_type": "睡眠",
+      "room": "主卧",
+      "time_slot": "evening",
+      "start_time": "21:12",
+      "end_time": "05:12",
+      "duration_min": 479.9,
+      "event_names": [
+        "准备入睡",
+        "入睡"
+      ],
+      "event_types": [
+        "准备阶段",
+        "休息阶段"
+      ]
+    }
+  ],
+  "transition_matrix": {
+    "晨跑→早间护理": 1,
+    "早间护理→准备早餐": 1,
+    "准备早餐→家庭早餐": 1,
+    "家庭早餐→阅读学习": 1,
+    "阅读学习→家务整理": 1,
+    "家务整理→午餐准备": 1,
+    "午餐准备→午餐时间": 1,
+    "午餐时间→午后小憩": 1,
+    "午后小憩→下午阅读": 1,
+    "下午阅读→准备晚餐": 1,
+    "准备晚餐→晚餐时间": 1,
+    "晚餐时间→家庭陪伴": 1,
+    "家庭陪伴→晚间护理": 1,
+    "晚间护理→独处时光": 1,
+    "独处时光→就寝时间": 1
+  },
+  "time_slot_patterns": {
+    "morning": {
+      "activity_types": {
+        "运动": 1,
+        "护理": 1,
+        "烹饪": 1,
+        "用餐": 1,
+        "学习": 1,
+        "家务": 1
+      },
+      "rooms": {
+        "客厅": 1,
+        "卫生间": 1,
+        "厨房": 1,
+        "餐厅": 1,
+        "次卧": 1,
+        "各个房间": 1
+      },
+      "activities": {
+        "晨跑": 1,
+        "早间护理": 1,
+        "准备早餐": 1,
+        "家庭早餐": 1,
+        "阅读学习": 1,
+        "家务整理": 1
+      }
+    },
+    "noon": {
+      "activity_types": {
+        "烹饪": 1,
+        "用餐": 1,
+        "休息": 1,
+        "学习": 1
+      },
+      "rooms": {
+        "厨房": 1,
+        "餐厅": 1,
+        "客厅": 1,
+        "次卧": 1
+      },
+      "activities": {
+        "午餐准备": 1,
+        "午餐时间": 1,
+        "午后小憩": 1,
+        "下午阅读": 1
+      }
+    },
+    "afternoon": {
+      "activity_types": {
+        "烹饪": 1,
+        "用餐": 1,
+        "陪伴": 1
+      },
+      "rooms": {
+        "厨房": 1,
+        "餐厅": 1,
+        "次卧": 1
+      },
+      "activities": {
+        "准备晚餐": 1,
+        "晚餐时间": 1,
+        "家庭陪伴": 1
+      }
+    },
+    "evening": {
+      "activity_types": {
+        "护理": 1,
+        "休息": 1,
+        "睡眠": 1
+      },
+      "rooms": {
+        "主卧": 2,
+        "卫生间": 1
+      },
+      "activities": {
+        "晚间护理": 1,
+        "独处时光": 1,
+        "就寝时间": 1
+      }
+    }
+  },
+  "common_trigrams": {
+    "晨跑 → 早间护理 → 准备早餐": 1,
+    "早间护理 → 准备早餐 → 家庭早餐": 1,
+    "准备早餐 → 家庭早餐 → 阅读学习": 1,
+    "家庭早餐 → 阅读学习 → 家务整理": 1,
+    "阅读学习 → 家务整理 → 午餐准备": 1,
+    "家务整理 → 午餐准备 → 午餐时间": 1,
+    "午餐准备 → 午餐时间 → 午后小憩": 1,
+    "午餐时间 → 午后小憩 → 下午阅读": 1,
+    "午后小憩 → 下午阅读 → 准备晚餐": 1,
+    "下午阅读 → 准备晚餐 → 晚餐时间": 1,
+    "准备晚餐 → 晚餐时间 → 家庭陪伴": 1,
+    "晚餐时间 → 家庭陪伴 → 晚间护理": 1,
+    "家庭陪伴 → 晚间护理 → 独处时光": 1,
+    "晚间护理 → 独处时光 → 就寝时间": 1
+  },
+  "common_bigrams": {
+    "晨跑 → 早间护理": 1,
+    "早间护理 → 准备早餐": 1,
+    "准备早餐 → 家庭早餐": 1,
+    "家庭早餐 → 阅读学习": 1,
+    "阅读学习 → 家务整理": 1,
+    "家务整理 → 午餐准备": 1,
+    "午餐准备 → 午餐时间": 1,
+    "午餐时间 → 午后小憩": 1,
+    "午后小憩 → 下午阅读": 1,
+    "下午阅读 → 准备晚餐": 1,
+    "准备晚餐 → 晚餐时间": 1,
+    "晚餐时间 → 家庭陪伴": 1,
+    "家庭陪伴 → 晚间护理": 1,
+    "晚间护理 → 独处时光": 1,
+    "独处时光 → 就寝时间": 1
+  },
+  "room_usage": {
+    "主卧": {
+      "total_duration_min": 569.3,
+      "visit_count": 2,
+      "activity_types": {
+        "休息": 1,
+        "睡眠": 1
+      }
+    },
+    "次卧": {
+      "total_duration_min": 265.3,
+      "visit_count": 3,
+      "activity_types": {
+        "学习": 2,
+        "陪伴": 1
+      }
+    },
+    "厨房": {
+      "total_duration_min": 223.6,
+      "visit_count": 3,
+      "activity_types": {
+        "烹饪": 3
+      }
+    },
+    "餐厅": {
+      "total_duration_min": 111.2,
+      "visit_count": 3,
+      "activity_types": {
+        "用餐": 3
+      }
+    },
+    "客厅": {
+      "total_duration_min": 87.6,
+      "visit_count": 2,
+      "activity_types": {
+        "运动": 1,
+        "休息": 1
+      }
+    },
+    "各个房间": {
+      "total_duration_min": 79.9,
+      "visit_count": 1,
+      "activity_types": {
+        "家务": 1
+      }
+    },
+    "卫生间": {
+      "total_duration_min": 55.5,
+      "visit_count": 2,
+      "activity_types": {
+        "护理": 2
+      }
+    }
+  },
+  "avg_duration_by_type": {
+    "睡眠": 479.9,
+    "烹饪": 74.5,
+    "学习": 89.2,
+    "休息": 74.2,
+    "用餐": 37.1,
+    "陪伴": 86.8,
+    "家务": 79.9,
+    "护理": 27.8,
+    "运动": 28.5
+  }
+}

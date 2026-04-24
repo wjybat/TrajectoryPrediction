@@ -1,0 +1,68 @@
+{
+  "prediction_summary": "Based on morning routine patterns and recent breakfast activity, the user will likely finish breakfast, then transition to exercise (treadmill jogging), followed by creative work in the bedroom.",
+  "predicted_activities": [
+    {
+      "activity_name": "Breakfast",
+      "activity_type": "family",
+      "room": "Living Room 1",
+      "estimated_start_time": "08:12",
+      "estimated_duration_minutes": 15,
+      "confidence": 0.85,
+      "reasoning": "Following the common sequence from Breakfast preparation and eating to Breakfast as seen in historical examples, finishing the meal in the same room.",
+      "sub_events": [
+        {
+          "event_name": "Eating breakfast with family",
+          "event_type": "family",
+          "estimated_duration_minutes": 10
+        },
+        {
+          "event_name": "Cleaning up after breakfast",
+          "event_type": "Household",
+          "estimated_duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "activity_name": "Jogging on the treadmill",
+      "activity_type": "Exercise",
+      "room": "Living Room",
+      "estimated_start_time": "08:27",
+      "estimated_duration_minutes": 30,
+      "confidence": 0.78,
+      "reasoning": "Morning habit profile shows regular treadmill jogging; Example 2 shows this follows breakfast activities in the morning sequence.",
+      "sub_events": [
+        {
+          "event_name": "Warm-up exercises",
+          "event_type": "exercise",
+          "estimated_duration_minutes": 5
+        },
+        {
+          "event_name": "Treadmill running session",
+          "event_type": "exercise",
+          "estimated_duration_minutes": 25
+        }
+      ]
+    },
+    {
+      "activity_name": "Sketching and Watercolor Painting",
+      "activity_type": "Creative",
+      "room": "Secondary Bedroom",
+      "estimated_start_time": "08:57",
+      "estimated_duration_minutes": 45,
+      "confidence": 0.72,
+      "reasoning": "Morning habit includes creative hobbies; Secondary Bedroom is primary zone for artistic creation per habit profile.",
+      "sub_events": [
+        {
+          "event_name": "Setting up art supplies",
+          "event_type": "Creative",
+          "estimated_duration_minutes": 10
+        },
+        {
+          "event_name": "Watercolor painting session",
+          "event_type": "Artistic",
+          "estimated_duration_minutes": 35
+        }
+      ]
+    }
+  ]
+}

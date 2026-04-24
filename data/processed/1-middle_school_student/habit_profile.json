@@ -1,0 +1,50 @@
+{
+  "overall_description": "The resident maintains a disciplined daily routine balancing academic work, creative hobbies, and family interaction. Significant time is allocated to self-care through regular exercise and bathing, alongside extensive periods of rest and sleep. Home activities center around the Secondary Bedroom for work and art, while communal spaces host meals and entertainment.",
+  "morning_habits": [
+    "Wake up and read",
+    "Breakfast preparation and eating",
+    "Jogging on the treadmill",
+    "Sketching and Watercolor Painting"
+  ],
+  "noon_habits": [
+    "Lunch preparation and eating",
+    "Relaxing bath",
+    "Homework and Study"
+  ],
+  "afternoon_habits": [
+    "Family Movie Time",
+    "Baking Cookies",
+    "Dinner preparation and eating",
+    "Outdoor Sketching"
+  ],
+  "evening_habits": [
+    "Evening Bath",
+    "Reading before sleep",
+    "Evening jog on treadmill",
+    "Dinner"
+  ],
+  "night_habits": [
+    "Sleeping"
+  ],
+  "common_sequences": [
+    "Wake up and read → Wake Up and Freshen Up",
+    "Waking up and reading → Morning Reading",
+    "Morning Reading → Breakfast preparation and eating",
+    "Breakfast preparation and eating → Breakfast"
+  ],
+  "room_preferences": {
+    "Secondary Bedroom": "Primary zone for sleep, study, and artistic creation",
+    "Living Room 1": "Main area for dining and household management",
+    "Living Room": "Dedicated space for physical exercise and media consumption",
+    "Bathroom": "Facility for personal hygiene and relaxation routines"
+  },
+  "activity_type_summary": {
+    "Rest": "Consumes the majority of daily time through extended sleep cycles",
+    "Study": "Reflects consistent academic engagement during midday hours",
+    "Creative": "Indicates frequent artistic output via sketching and painting",
+    "Meal": "Marks regular scheduled nutrition breaks throughout the day"
+  },
+  "simulation_id": "merged::1-middle_school_student",
+  "_source_language": "en",
+  "_prompt_version": 2
+}

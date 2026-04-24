@@ -1,0 +1,73 @@
+{
+  "prediction_summary": "基于用户下午烹饪晚餐的习惯及历史轨迹样例，预测接下来将进入用餐、亲子陪伴及晚间个人护理环节。",
+  "predicted_activities": [
+    {
+      "activity_name": "晚餐时间",
+      "activity_type": "用餐",
+      "room": "餐厅",
+      "estimated_start_time": "17:35",
+      "estimated_duration_minutes": 35,
+      "confidence": 0.95,
+      "reasoning": "当前处于准备晚餐阶段，根据三餐规律及样例 3 轨迹，烹饪后通常紧接着用餐。",
+      "sub_events": [
+        {
+          "event_name": "餐桌布置与摆盘",
+          "event_type": "准备阶段",
+          "estimated_duration_minutes": 5
+        },
+        {
+          "event_name": "家庭共进晚餐",
+          "event_type": "用餐阶段",
+          "estimated_duration_minutes": 25
+        },
+        {
+          "event_name": "餐后餐具清理",
+          "event_type": "整理阶段",
+          "estimated_duration_minutes": 5
+        }
+      ]
+    },
+    {
+      "activity_name": "家庭陪伴",
+      "activity_type": "陪伴",
+      "room": "次卧",
+      "estimated_start_time": "18:10",
+      "estimated_duration_minutes": 80,
+      "confidence": 0.92,
+      "reasoning": "符合用户画像中晚餐后在次卧陪伴孩子完成作业或交流的晚间习惯，参考样例 3 的后续行为。",
+      "sub_events": [
+        {
+          "event_name": "检查并辅导作业",
+          "event_type": "教育互动",
+          "estimated_duration_minutes": 50
+        },
+        {
+          "event_name": "亲子日常交流",
+          "event_type": "情感互动",
+          "estimated_duration_minutes": 30
+        }
+      ]
+    },
+    {
+      "activity_name": "晚间护理",
+      "activity_type": "护理",
+      "room": "卫生间",
+      "estimated_start_time": "19:30",
+      "estimated_duration_minutes": 25,
+      "confidence": 0.88,
+      "reasoning": "遵循用户晚间洗漱护肤的个人护理习惯，为后续主卧独处及就寝做准备。",
+      "sub_events": [
+        {
+          "event_name": "面部清洁与洗漱",
+          "event_type": "清洁",
+          "estimated_duration_minutes": 10
+        },
+        {
+          "event_name": "皮肤保养与护肤",
+          "event_type": "美容",
+          "estimated_duration_minutes": 15
+        }
+      ]
+    }
+  ]
+}
