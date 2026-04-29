@@ -4,9 +4,9 @@ pipeline/evaluator.py – Batch Evaluation
 Runs a sliding-window batch evaluation over the activity sequence.
 
 For each sampled prediction point i:
-  - Context  : activities[0 .. i]
+    - Context  : same-day activities before activities[i]
   - Query    : activities[i]          (the "current" activity)
-  - GT       : activities[i+1 .. i+n_steps]
+    - GT       : the next n same-day activities after activities[i]
   - Pred     : LLM output via full Phase-3 pipeline
 
 Metrics computed
@@ -35,7 +35,7 @@ from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
 import config
-from pipeline.data_loader import SimulationData
+from pipeline.data_loader import SimulationData, get_same_group_future, get_same_group_history
 from pipeline.habit_summarizer import format_habit_profile_text
 from pipeline.language_utils import build_observed_label_space
 from pipeline.retriever import TrajectoryRetriever
@@ -125,9 +125,8 @@ def _normalized_edit_distance(pred_names: List[str], gt_names: List[str]) -> flo
 # ── Ground truth builder ───────────────────────────────────────────────────────
 
 def _build_ground_truth(data: SimulationData, start_idx: int, n_steps: int) -> List[Dict]:
-    acts = data.activities
     gt = []
-    for act in acts[start_idx: start_idx + n_steps]:
+    for act in get_same_group_future(data.activities, start_idx, n_steps):
         gt.append({
             "activity_name": act.name,
             "activity_type": act.activity_type,
@@ -161,7 +160,7 @@ def _eval_one_sample(
             "start_time":    a.start_time.strftime("%H:%M"),
             "duration_min":  round(a.duration_minutes, 1),
         }
-        for a in acts[:query_idx]
+        for a in get_same_group_history(acts, query_idx)
     ]
 
     current_events = [
@@ -266,17 +265,20 @@ def _eval_one_sample(
 # ── Sampling strategy ──────────────────────────────────────────────────────────
 
 def _sample_indices(
-    n_activities: int,
+    activities: List,
     n_steps: int,
     min_history: int,
     max_samples: int,
 ) -> List[int]:
-    """Return up to max_samples evenly-spaced indices from the valid range."""
-    lo = min_history
-    hi = n_activities - n_steps - 1   # last index with full GT available
-    if lo > hi:
+    """Return evenly-spaced indices with enough same-day history and future context."""
+    valid = [
+        idx
+        for idx in range(len(activities))
+        if len(get_same_group_history(activities, idx)) >= min_history
+        and len(get_same_group_future(activities, idx + 1, n_steps)) >= n_steps
+    ]
+    if not valid:
         return []
-    valid = list(range(lo, hi + 1))
     if len(valid) <= max_samples:
         return valid
     # evenly spaced (guarantees first and last are included)
@@ -305,7 +307,7 @@ def run_evaluation(
         profile:           Habit profile dict (Phase 2 output).
         n_steps:           Number of future activities to predict per sample.
         top_k:             Retrieved few-shot examples per query (defaults to config).
-        min_history:       Minimum activities required before the query point.
+        min_history:       Minimum same-day activities required before the query point.
         max_samples:       Cap on total number of LLM calls.
         inter_call_delay:  Seconds to wait between consecutive LLM calls.
 
@@ -323,14 +325,14 @@ def run_evaluation(
     habit_text = format_habit_profile_text(profile)
 
     indices = _sample_indices(
-        n_activities=len(data.activities),
+        activities=data.activities,
         n_steps=n_steps,
         min_history=min_history,
         max_samples=max_samples,
     )
 
     if not indices:
-        print("  [evaluator] No valid indices found – dataset too small for these settings.")
+        print("  [evaluator] No valid indices found – dataset too small under the current same-day boundary settings.")
         return [], {"n_total": 0, "n_valid": 0, "n_failed": 0}
 
     print(f"  Evaluating {len(indices)} sample(s)  n_steps={n_steps}  top_k={top_k}")

@@ -1,66 +1,71 @@
 {
-  "prediction_summary": "Based on morning routine patterns and recent breakfast activity, the user will likely finish breakfast, then transition to exercise (treadmill jogging), followed by creative work in the bedroom.",
+  "prediction_summary": "Based on the habit profile sequence 'Afternoon homework session → Family movie time → Dinner preparation and eating' and few-shot examples, the user will transition from movie time to dinner preparation, followed by cleanup and evening reading.",
   "predicted_activities": [
     {
-      "activity_name": "Breakfast",
-      "activity_type": "family",
+      "activity_name": "Dinner preparation and eating",
+      "activity_type": "Meal",
       "room": "Living Room 1",
-      "estimated_start_time": "08:12",
-      "estimated_duration_minutes": 15,
-      "confidence": 0.85,
-      "reasoning": "Following the common sequence from Breakfast preparation and eating to Breakfast as seen in historical examples, finishing the meal in the same room.",
-      "sub_events": [
-        {
-          "event_name": "Eating breakfast with family",
-          "event_type": "family",
-          "estimated_duration_minutes": 10
-        },
-        {
-          "event_name": "Cleaning up after breakfast",
-          "event_type": "Household",
-          "estimated_duration_minutes": 5
-        }
-      ]
-    },
-    {
-      "activity_name": "Jogging on the treadmill",
-      "activity_type": "Exercise",
-      "room": "Living Room",
-      "estimated_start_time": "08:27",
-      "estimated_duration_minutes": 30,
-      "confidence": 0.78,
-      "reasoning": "Morning habit profile shows regular treadmill jogging; Example 2 shows this follows breakfast activities in the morning sequence.",
-      "sub_events": [
-        {
-          "event_name": "Warm-up exercises",
-          "event_type": "exercise",
-          "estimated_duration_minutes": 5
-        },
-        {
-          "event_name": "Treadmill running session",
-          "event_type": "exercise",
-          "estimated_duration_minutes": 25
-        }
-      ]
-    },
-    {
-      "activity_name": "Sketching and Watercolor Painting",
-      "activity_type": "Creative",
-      "room": "Secondary Bedroom",
-      "estimated_start_time": "08:57",
+      "estimated_start_time": "18:45",
       "estimated_duration_minutes": 45,
-      "confidence": 0.72,
-      "reasoning": "Morning habit includes creative hobbies; Secondary Bedroom is primary zone for artistic creation per habit profile.",
+      "confidence": 0.92,
+      "reasoning": "Aligns with the common sequence in the habit profile following family movie time; current time (18:29) indicates transition to evening meal habits.",
       "sub_events": [
         {
-          "event_name": "Setting up art supplies",
-          "event_type": "Creative",
+          "event_name": "Gathering dinner ingredients",
+          "event_type": "Preparation",
           "estimated_duration_minutes": 10
         },
         {
-          "event_name": "Watercolor painting session",
-          "event_type": "Artistic",
-          "estimated_duration_minutes": 35
+          "event_name": "Cooking dinner",
+          "event_type": "Execution",
+          "estimated_duration_minutes": 20
+        },
+        {
+          "event_name": "Family dinner",
+          "event_type": "Execution",
+          "estimated_duration_minutes": 15
+        }
+      ]
+    },
+    {
+      "activity_name": "Tidy up dining table",
+      "activity_type": "Chore",
+      "room": "Living Room 1",
+      "estimated_start_time": "19:30",
+      "estimated_duration_minutes": 15,
+      "confidence": 0.88,
+      "reasoning": "Consistent with post-dinner cleanup patterns observed in few-shot examples and household routine structure.",
+      "sub_events": [
+        {
+          "event_name": "Clearing dishes",
+          "event_type": "Cleanup",
+          "estimated_duration_minutes": 5
+        },
+        {
+          "event_name": "Wiping the table",
+          "event_type": "Cleanup",
+          "estimated_duration_minutes": 10
+        }
+      ]
+    },
+    {
+      "activity_name": "Nighttime reading",
+      "activity_type": "Leisure",
+      "room": "Secondary Bedroom",
+      "estimated_start_time": "19:45",
+      "estimated_duration_minutes": 60,
+      "confidence": 0.85,
+      "reasoning": "Matches Evening habits profile for solitude and rest after daily tasks; Secondary Bedroom is the primary location for reading activities.",
+      "sub_events": [
+        {
+          "event_name": "Preparing reading environment",
+          "event_type": "Preparation",
+          "estimated_duration_minutes": 5
+        },
+        {
+          "event_name": "Reading book",
+          "event_type": "Execution",
+          "estimated_duration_minutes": 55
         }
       ]
     }

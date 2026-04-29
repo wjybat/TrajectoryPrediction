@@ -6,87 +6,87 @@
   "action_step_count": 545,
   "timeline": [
     "06:30-06:58 [morning   ] Wake up and read  (Secondary Bedroom, 28.1min)",
-    "06:30-06:58 [morning   ] Wake up and read  (Secondary Bedroom, 28.1min)",
-    "06:30-06:39 [morning   ] Wake Up and Freshen Up  (Bathroom, 9.1min)",
-    "06:30-06:59 [morning   ] Waking up and reading  (Secondary Bedroom, 29.1min)",
-    "06:30-06:58 [morning   ] Morning Reading  (Secondary Bedroom, 28.1min)",
-    "06:39-07:25 [morning   ] Morning Reading  (Secondary Bedroom, 46.2min)",
     "06:58-07:50 [morning   ] Breakfast preparation and eating  (Living Room 1, 52.3min)",
-    "06:58-07:18 [morning   ] Preparing Breakfast  (Kitchen, 20.6min)",
-    "06:58-07:42 [morning   ] Breakfast preparation and eating  (Living Room 1, 44.1min)",
-    "06:59-07:24 [morning   ] Breakfast preparation and eating  (Living Room 1, 25.4min)",
-    "07:18-07:47 [morning   ] Breakfast     (Living Room 1, 29.1min)",
-    "07:24-07:53 [morning   ] Jogging on the treadmill  (Living Room, 29.1min)",
-    "07:25-07:49 [morning   ] Breakfast Preparation and Eating  (Living Room 1, 24.4min)",
-    "07:42-08:11 [morning   ] Jogging on treadmill  (Living Room, 29.6min)",
-    "07:47-08:16 [morning   ] Jogging       (Living Room, 29.1min)",
-    "07:49-09:47 [morning   ] Sketching and Watercolor Painting  (Secondary Bedroom, 118.1min)",
     "07:50-08:18 [morning   ] Morning jog on treadmill  (Living Room, 28.2min)",
-    "07:53-08:22 [morning   ] Shower and getting ready  (Bathroom, 28.6min)",
-    "08:11-09:56 [morning   ] Sketching and painting  (Secondary Bedroom, 104.2min)",
-    "08:16-08:42 [morning   ] Shower and Getting Ready  (Bathroom, 25.8min)",
     "08:18-10:16 [morning   ] Sketching and painting  (Secondary Bedroom, 118.3min)",
-    "08:22-09:51 [morning   ] Drawing and sketching  (Secondary Bedroom, 89.2min)",
-    "08:42-10:05 [morning   ] Sketching     (Secondary Bedroom, 83.0min)",
-    "09:47-10:15 [morning   ] Household Chores  (Living Room 1, 27.4min)",
-    "09:51-11:50 [morning   ] Family outing to the park  (outdoor, 119.1min)",
-    "09:56-11:55 [morning   ] Family outing to the park  (outdoor, 119.1min)",
-    "10:05-12:34 [morning   ] Family Picnic  (outdoor, 149.1min)",
-    "10:15-10:44 [morning   ] Jogging on the Treadmill  (Living Room, 29.2min)",
     "10:16-10:43 [morning   ] Help with household chores  (Living Room 1, 26.4min)",
     "10:43-11:38 [morning   ] Lunch preparation and eating  (Living Room 1, 55.5min)",
-    "10:44-11:41 [morning   ] Baking Cookies  (Kitchen, 57.3min)",
     "11:38-12:06 [noon      ] Relaxing bath  (Bathroom, 28.2min)",
-    "11:41-12:38 [noon      ] Lunch and Cleanup  (Living Room 1, 56.7min)",
-    "11:50-12:32 [noon      ] Lunch preparation and eating  (Living Room 1, 41.8min)",
-    "11:55-12:35 [noon      ] Lunch preparation and eating  (Living Room 1, 39.9min)",
     "12:06-12:35 [noon      ] Reading time  (Secondary Bedroom, 28.8min)",
-    "12:32-12:44 [noon      ] Tidying up after lunch  (Living Room 1, 12.2min)",
-    "12:34-12:55 [noon      ] Preparing Lunch  (Kitchen, 20.2min)",
-    "12:35-13:19 [noon      ] Relaxing bath  (Bathroom, 44.6min)",
     "12:35-14:34 [noon      ] Visit to the park  (outdoor, 119.1min)",
-    "12:38-13:04 [noon      ] Relaxing Bath  (Bathroom, 26.2min)",
-    "12:44-13:39 [noon      ] Relaxing and daydreaming  (Secondary Bedroom, 55.1min)",
-    "12:55-13:23 [noon      ] Lunch         (Living Room 1, 28.2min)",
-    "13:04-15:03 [noon      ] Homework and Study  (Secondary Bedroom, 118.9min)",
-    "13:19-15:19 [noon      ] Homework and doodling  (Secondary Bedroom, 119.7min)",
-    "13:23-15:16 [noon      ] Homework      (Secondary Bedroom, 113.1min)",
-    "13:39-15:38 [noon      ] Homework and doodling  (Secondary Bedroom, 119.4min)",
     "14:34-16:33 [afternoon ] Afternoon homework session  (Secondary Bedroom, 118.7min)",
-    "15:03-17:01 [afternoon ] Family Movie Time  (Living Room, 118.1min)",
-    "15:16-17:08 [afternoon ] Family Movie Time  (Living Room, 111.6min)",
-    "15:19-17:14 [afternoon ] Movie time with family  (Living Room, 114.8min)",
-    "15:38-16:38 [afternoon ] Baking cookies  (Kitchen, 59.4min)",
     "16:33-18:29 [afternoon ] Family movie time  (Living Room, 115.7min)",
-    "16:38-18:37 [afternoon ] Family movie time  (Living Room, 119.5min)",
-    "17:01-17:31 [afternoon ] Afternoon Snack  (Living Room 1, 29.6min)",
-    "17:08-17:58 [afternoon ] Baking Cookies  (Kitchen, 50.6min)",
+    "18:29-19:23 [evening   ] Dinner preparation and eating  (Living Room 1, 54.6min)",
+    "19:23-19:52 [evening   ] Evening jog on treadmill  (Living Room, 29.1min)",
+    "19:52-20:22 [evening   ] Nighttime reading  (Secondary Bedroom, 29.3min)",
+    "20:22-05:50 [evening   ] Sleep         (Secondary Bedroom, 568.1min)",
+    "06:30-06:58 [morning   ] Wake up and read  (Secondary Bedroom, 28.1min)",
+    "06:58-07:42 [morning   ] Breakfast preparation and eating  (Living Room 1, 44.1min)",
+    "07:42-08:11 [morning   ] Jogging on treadmill  (Living Room, 29.6min)",
+    "08:11-09:56 [morning   ] Sketching and painting  (Secondary Bedroom, 104.2min)",
+    "09:56-11:55 [morning   ] Family outing to the park  (outdoor, 119.1min)",
+    "11:55-12:35 [noon      ] Lunch preparation and eating  (Living Room 1, 39.9min)",
+    "12:35-13:19 [noon      ] Relaxing bath  (Bathroom, 44.6min)",
+    "13:19-15:19 [noon      ] Homework and doodling  (Secondary Bedroom, 119.7min)",
+    "15:19-17:14 [afternoon ] Movie time with family  (Living Room, 114.8min)",
     "17:14-17:59 [afternoon ] Dinner preparation and eating  (Living Room 1, 44.8min)",
-    "17:31-19:00 [afternoon ] Outdoor Sketching  (outdoor, 89.8min)",
-    "17:58-18:23 [afternoon ] Setting and Clearing Dinner Table  (Living Room 1, 24.6min)",
     "17:59-18:11 [afternoon ] Tidy up dining table  (Living Room 1, 12.3min)",
     "18:11-19:36 [evening   ] Evening sketching  (Secondary Bedroom, 85.2min)",
-    "18:23-18:52 [evening   ] Dinner        (Living Room 1, 29.1min)",
-    "18:29-19:23 [evening   ] Dinner preparation and eating  (Living Room 1, 54.6min)",
-    "18:37-19:22 [evening   ] Dinner preparation and eating  (Living Room 1, 44.4min)",
-    "18:52-19:49 [evening   ] Evening Bath  (Bathroom, 57.0min)",
-    "19:00-19:59 [evening   ] Dinner and Family Time  (Living Room 1, 59.1min)",
-    "19:22-19:35 [evening   ] Tidying up after dinner  (Living Room 1, 13.1min)",
-    "19:23-19:52 [evening   ] Evening jog on treadmill  (Living Room, 29.1min)",
-    "19:35-20:19 [evening   ] Long bath and relaxation  (Bathroom, 43.7min)",
     "19:36-20:04 [evening   ] Prepare for bed  (Bathroom, 27.6min)",
-    "19:49-20:47 [evening   ] Bedtime Reading  (Secondary Bedroom, 58.2min)",
-    "19:52-20:22 [evening   ] Nighttime reading  (Secondary Bedroom, 29.3min)",
-    "19:59-20:29 [evening   ] Evening Reading  (Secondary Bedroom, 29.9min)",
     "20:04-21:03 [evening   ] Reading before sleep  (Secondary Bedroom, 59.0min)",
-    "20:19-21:02 [evening   ] Reading before bed  (Secondary Bedroom, 43.7min)",
-    "20:22-05:50 [evening   ] Sleep         (Secondary Bedroom, 568.1min)",
-    "20:29-20:57 [evening   ] Nighttime Routine  (Bathroom, 27.2min)",
-    "20:47-05:17 [evening   ] Sleep         (Secondary Bedroom, 510.0min)",
-    "20:57-05:53 [evening   ] Bedtime       (Secondary Bedroom, 536.2min)",
-    "21:02-22:27 [evening   ] Finishing homework  (Secondary Bedroom, 85.1min)",
     "21:03-06:01 [evening   ] Sleep         (Secondary Bedroom, 538.0min)",
-    "22:27-05:56 [night     ] Sleeping      (Secondary Bedroom, 448.1min)"
+    "06:30-06:39 [morning   ] Wake Up and Freshen Up  (Bathroom, 9.1min)",
+    "06:39-07:25 [morning   ] Morning Reading  (Secondary Bedroom, 46.2min)",
+    "07:25-07:49 [morning   ] Breakfast Preparation and Eating  (Living Room 1, 24.4min)",
+    "07:49-09:47 [morning   ] Sketching and Watercolor Painting  (Secondary Bedroom, 118.1min)",
+    "09:47-10:15 [morning   ] Household Chores  (Living Room 1, 27.4min)",
+    "10:15-10:44 [morning   ] Jogging on the Treadmill  (Living Room, 29.2min)",
+    "10:44-11:41 [morning   ] Baking Cookies  (Kitchen, 57.3min)",
+    "11:41-12:38 [noon      ] Lunch and Cleanup  (Living Room 1, 56.7min)",
+    "12:38-13:04 [noon      ] Relaxing Bath  (Bathroom, 26.2min)",
+    "13:04-15:03 [noon      ] Homework and Study  (Secondary Bedroom, 118.9min)",
+    "15:03-17:01 [afternoon ] Family Movie Time  (Living Room, 118.1min)",
+    "17:01-17:31 [afternoon ] Afternoon Snack  (Living Room 1, 29.6min)",
+    "17:31-19:00 [afternoon ] Outdoor Sketching  (outdoor, 89.8min)",
+    "19:00-19:59 [evening   ] Dinner and Family Time  (Living Room 1, 59.1min)",
+    "19:59-20:29 [evening   ] Evening Reading  (Secondary Bedroom, 29.9min)",
+    "20:29-20:57 [evening   ] Nighttime Routine  (Bathroom, 27.2min)",
+    "20:57-05:53 [evening   ] Bedtime       (Secondary Bedroom, 536.2min)",
+    "06:30-06:59 [morning   ] Waking up and reading  (Secondary Bedroom, 29.1min)",
+    "06:59-07:24 [morning   ] Breakfast preparation and eating  (Living Room 1, 25.4min)",
+    "07:24-07:53 [morning   ] Jogging on the treadmill  (Living Room, 29.1min)",
+    "07:53-08:22 [morning   ] Shower and getting ready  (Bathroom, 28.6min)",
+    "08:22-09:51 [morning   ] Drawing and sketching  (Secondary Bedroom, 89.2min)",
+    "09:51-11:50 [morning   ] Family outing to the park  (outdoor, 119.1min)",
+    "11:50-12:32 [noon      ] Lunch preparation and eating  (Living Room 1, 41.8min)",
+    "12:32-12:44 [noon      ] Tidying up after lunch  (Living Room 1, 12.2min)",
+    "12:44-13:39 [noon      ] Relaxing and daydreaming  (Secondary Bedroom, 55.1min)",
+    "13:39-15:38 [noon      ] Homework and doodling  (Secondary Bedroom, 119.4min)",
+    "15:38-16:38 [afternoon ] Baking cookies  (Kitchen, 59.4min)",
+    "16:38-18:37 [afternoon ] Family movie time  (Living Room, 119.5min)",
+    "18:37-19:22 [evening   ] Dinner preparation and eating  (Living Room 1, 44.4min)",
+    "19:22-19:35 [evening   ] Tidying up after dinner  (Living Room 1, 13.1min)",
+    "19:35-20:19 [evening   ] Long bath and relaxation  (Bathroom, 43.7min)",
+    "20:19-21:02 [evening   ] Reading before bed  (Secondary Bedroom, 43.7min)",
+    "21:02-22:27 [evening   ] Finishing homework  (Secondary Bedroom, 85.1min)",
+    "22:27-05:56 [night     ] Sleeping      (Secondary Bedroom, 448.1min)",
+    "06:30-06:58 [morning   ] Morning Reading  (Secondary Bedroom, 28.1min)",
+    "06:58-07:18 [morning   ] Preparing Breakfast  (Kitchen, 20.6min)",
+    "07:18-07:47 [morning   ] Breakfast     (Living Room 1, 29.1min)",
+    "07:47-08:16 [morning   ] Jogging       (Living Room, 29.1min)",
+    "08:16-08:42 [morning   ] Shower and Getting Ready  (Bathroom, 25.8min)",
+    "08:42-10:05 [morning   ] Sketching     (Secondary Bedroom, 83.0min)",
+    "10:05-12:34 [morning   ] Family Picnic  (outdoor, 149.1min)",
+    "12:34-12:55 [noon      ] Preparing Lunch  (Kitchen, 20.2min)",
+    "12:55-13:23 [noon      ] Lunch         (Living Room 1, 28.2min)",
+    "13:23-15:16 [noon      ] Homework      (Secondary Bedroom, 113.1min)",
+    "15:16-17:08 [afternoon ] Family Movie Time  (Living Room, 111.6min)",
+    "17:08-17:58 [afternoon ] Baking Cookies  (Kitchen, 50.6min)",
+    "17:58-18:23 [afternoon ] Setting and Clearing Dinner Table  (Living Room 1, 24.6min)",
+    "18:23-18:52 [evening   ] Dinner        (Living Room 1, 29.1min)",
+    "18:52-19:49 [evening   ] Evening Bath  (Bathroom, 57.0min)",
+    "19:49-20:47 [evening   ] Bedtime Reading  (Secondary Bedroom, 58.2min)",
+    "20:47-05:17 [evening   ] Sleep         (Secondary Bedroom, 510.0min)"
   ],
   "activity_sequence": [
     {
@@ -94,6 +94,7 @@
       "activity_name": "Wake up and read",
       "activity_type": "Personal",
       "room": "Secondary Bedroom",
+      "sequence_group": "day1",
       "time_slot": "morning",
       "start_time": "06:30",
       "end_time": "06:58",
@@ -108,95 +109,11 @@
       ]
     },
     {
-      "activity_id": "day2:activity:1",
-      "activity_name": "Wake up and read",
-      "activity_type": "Personal",
-      "room": "Secondary Bedroom",
-      "time_slot": "morning",
-      "start_time": "06:30",
-      "end_time": "06:58",
-      "duration_min": 28.1,
-      "event_names": [
-        "Waking up",
-        "Selecting a book",
-        "Reading a book"
-      ],
-      "event_types": [
-        "Personal"
-      ]
-    },
-    {
-      "activity_id": "day3:activity:1",
-      "activity_name": "Wake Up and Freshen Up",
-      "activity_type": "Personal Care",
-      "room": "Bathroom",
-      "time_slot": "morning",
-      "start_time": "06:30",
-      "end_time": "06:39",
-      "duration_min": 9.1,
-      "event_names": [
-        "Using Toilet",
-        "Washing Face"
-      ],
-      "event_types": [
-        "Personal Care"
-      ]
-    },
-    {
-      "activity_id": "day4:activity:1",
-      "activity_name": "Waking up and reading",
-      "activity_type": "Personal",
-      "room": "Secondary Bedroom",
-      "time_slot": "morning",
-      "start_time": "06:30",
-      "end_time": "06:59",
-      "duration_min": 29.1,
-      "event_names": [
-        "Waking up and adjusting",
-        "Reading in bed"
-      ],
-      "event_types": [
-        "Personal"
-      ]
-    },
-    {
-      "activity_id": "day5:activity:1",
-      "activity_name": "Morning Reading",
-      "activity_type": "leisure",
-      "room": "Secondary Bedroom",
-      "time_slot": "morning",
-      "start_time": "06:30",
-      "end_time": "06:58",
-      "duration_min": 28.1,
-      "event_names": [
-        "Waking up and stretching",
-        "Reading a fantasy novel in bed"
-      ],
-      "event_types": [
-        "leisure"
-      ]
-    },
-    {
-      "activity_id": "day3:activity:2",
-      "activity_name": "Morning Reading",
-      "activity_type": "Leisure",
-      "room": "Secondary Bedroom",
-      "time_slot": "morning",
-      "start_time": "06:39",
-      "end_time": "07:25",
-      "duration_min": 46.2,
-      "event_names": [
-        "Morning Reading"
-      ],
-      "event_types": [
-        "Leisure"
-      ]
-    },
-    {
       "activity_id": "day1:activity:2",
       "activity_name": "Breakfast preparation and eating",
       "activity_type": "Household",
       "room": "Living Room 1",
+      "sequence_group": "day1",
       "time_slot": "morning",
       "start_time": "06:58",
       "end_time": "07:50",
@@ -210,167 +127,11 @@
       ]
     },
     {
-      "activity_id": "day5:activity:2",
-      "activity_name": "Preparing Breakfast",
-      "activity_type": "family",
-      "room": "Kitchen",
-      "time_slot": "morning",
-      "start_time": "06:58",
-      "end_time": "07:18",
-      "duration_min": 20.6,
-      "event_names": [
-        "Gathering ingredients and utensils",
-        "Cooking breakfast",
-        "Cleaning up"
-      ],
-      "event_types": [
-        "family"
-      ]
-    },
-    {
-      "activity_id": "day2:activity:2",
-      "activity_name": "Breakfast preparation and eating",
-      "activity_type": "Meal",
-      "room": "Living Room 1",
-      "time_slot": "morning",
-      "start_time": "06:58",
-      "end_time": "07:42",
-      "duration_min": 44.1,
-      "event_names": [
-        "Preparing breakfast ingredients",
-        "Cooking breakfast",
-        "Eating breakfast with family"
-      ],
-      "event_types": [
-        "Meal"
-      ]
-    },
-    {
-      "activity_id": "day4:activity:2",
-      "activity_name": "Breakfast preparation and eating",
-      "activity_type": "Household",
-      "room": "Living Room 1",
-      "time_slot": "morning",
-      "start_time": "06:59",
-      "end_time": "07:24",
-      "duration_min": 25.4,
-      "event_names": [
-        "Gathering breakfast ingredients",
-        "Cooking breakfast",
-        "Eating breakfast with family"
-      ],
-      "event_types": [
-        "Household"
-      ]
-    },
-    {
-      "activity_id": "day5:activity:3",
-      "activity_name": "Breakfast",
-      "activity_type": "family",
-      "room": "Living Room 1",
-      "time_slot": "morning",
-      "start_time": "07:18",
-      "end_time": "07:47",
-      "duration_min": 29.1,
-      "event_names": [
-        "Having breakfast"
-      ],
-      "event_types": [
-        "family"
-      ]
-    },
-    {
-      "activity_id": "day4:activity:3",
-      "activity_name": "Jogging on the treadmill",
-      "activity_type": "Exercise",
-      "room": "Living Room",
-      "time_slot": "morning",
-      "start_time": "07:24",
-      "end_time": "07:53",
-      "duration_min": 29.1,
-      "event_names": [
-        "Jogging on the treadmill"
-      ],
-      "event_types": [
-        "Exercise"
-      ]
-    },
-    {
-      "activity_id": "day3:activity:3",
-      "activity_name": "Breakfast Preparation and Eating",
-      "activity_type": "Meal",
-      "room": "Living Room 1",
-      "time_slot": "morning",
-      "start_time": "07:25",
-      "end_time": "07:49",
-      "duration_min": 24.4,
-      "event_names": [
-        "Preparing Breakfast Ingredients",
-        "Cooking Breakfast",
-        "Family Breakfast"
-      ],
-      "event_types": [
-        "Meal Preparation",
-        "Meal"
-      ]
-    },
-    {
-      "activity_id": "day2:activity:3",
-      "activity_name": "Jogging on treadmill",
-      "activity_type": "Exercise",
-      "room": "Living Room",
-      "time_slot": "morning",
-      "start_time": "07:42",
-      "end_time": "08:11",
-      "duration_min": 29.6,
-      "event_names": [
-        "Jogging on treadmill"
-      ],
-      "event_types": [
-        "Exercise"
-      ]
-    },
-    {
-      "activity_id": "day5:activity:4",
-      "activity_name": "Jogging",
-      "activity_type": "exercise",
-      "room": "Living Room",
-      "time_slot": "morning",
-      "start_time": "07:47",
-      "end_time": "08:16",
-      "duration_min": 29.1,
-      "event_names": [
-        "Jogging on the treadmill"
-      ],
-      "event_types": [
-        "exercise"
-      ]
-    },
-    {
-      "activity_id": "day3:activity:4",
-      "activity_name": "Sketching and Watercolor Painting",
-      "activity_type": "Creative",
-      "room": "Secondary Bedroom",
-      "time_slot": "morning",
-      "start_time": "07:49",
-      "end_time": "09:47",
-      "duration_min": 118.1,
-      "event_names": [
-        "Setting Up Sketching Materials",
-        "Sketching and Painting",
-        "Cleaning Up Art Supplies"
-      ],
-      "event_types": [
-        "Preparation",
-        "Creative Work",
-        "Cleanup"
-      ]
-    },
-    {
       "activity_id": "day1:activity:3",
       "activity_name": "Morning jog on treadmill",
       "activity_type": "Exercise",
       "room": "Living Room",
+      "sequence_group": "day1",
       "time_slot": "morning",
       "start_time": "07:50",
       "end_time": "08:18",
@@ -383,63 +144,11 @@
       ]
     },
     {
-      "activity_id": "day4:activity:4",
-      "activity_name": "Shower and getting ready",
-      "activity_type": "Personal",
-      "room": "Bathroom",
-      "time_slot": "morning",
-      "start_time": "07:53",
-      "end_time": "08:22",
-      "duration_min": 28.6,
-      "event_names": [
-        "Taking a shower",
-        "Grooming and getting ready"
-      ],
-      "event_types": [
-        "Personal"
-      ]
-    },
-    {
-      "activity_id": "day2:activity:4",
-      "activity_name": "Sketching and painting",
-      "activity_type": "Hobby",
-      "room": "Secondary Bedroom",
-      "time_slot": "morning",
-      "start_time": "08:11",
-      "end_time": "09:56",
-      "duration_min": 104.2,
-      "event_names": [
-        "Setting up sketching materials",
-        "Sketching initial outlines",
-        "Painting and adding details"
-      ],
-      "event_types": [
-        "Preparation",
-        "Creative Work"
-      ]
-    },
-    {
-      "activity_id": "day5:activity:5",
-      "activity_name": "Shower and Getting Ready",
-      "activity_type": "self-care",
-      "room": "Bathroom",
-      "time_slot": "morning",
-      "start_time": "08:16",
-      "end_time": "08:42",
-      "duration_min": 25.8,
-      "event_names": [
-        "Taking a shower",
-        "Getting ready for the day"
-      ],
-      "event_types": [
-        "self-care"
-      ]
-    },
-    {
       "activity_id": "day1:activity:4",
       "activity_name": "Sketching and painting",
       "activity_type": "Artistic",
       "room": "Secondary Bedroom",
+      "sequence_group": "day1",
       "time_slot": "morning",
       "start_time": "08:18",
       "end_time": "10:16",
@@ -453,128 +162,11 @@
       ]
     },
     {
-      "activity_id": "day4:activity:5",
-      "activity_name": "Drawing and sketching",
-      "activity_type": "Creative",
-      "room": "Secondary Bedroom",
-      "time_slot": "morning",
-      "start_time": "08:22",
-      "end_time": "09:51",
-      "duration_min": 89.2,
-      "event_names": [
-        "Setting up art materials",
-        "Sketching ideas",
-        "Watercolor painting"
-      ],
-      "event_types": [
-        "Preparation",
-        "Creative"
-      ]
-    },
-    {
-      "activity_id": "day5:activity:6",
-      "activity_name": "Sketching",
-      "activity_type": "creative",
-      "room": "Secondary Bedroom",
-      "time_slot": "morning",
-      "start_time": "08:42",
-      "end_time": "10:05",
-      "duration_min": 83.0,
-      "event_names": [
-        "Setting up sketching materials",
-        "Sketching in the sketchbook",
-        "Tidying up sketching materials"
-      ],
-      "event_types": [
-        "creative"
-      ]
-    },
-    {
-      "activity_id": "day3:activity:5",
-      "activity_name": "Household Chores",
-      "activity_type": "Chores",
-      "room": "Living Room 1",
-      "time_slot": "morning",
-      "start_time": "09:47",
-      "end_time": "10:15",
-      "duration_min": 27.4,
-      "event_names": [
-        "Clearing the Dining Table",
-        "Wiping the Dining Table"
-      ],
-      "event_types": [
-        "Cleanup"
-      ]
-    },
-    {
-      "activity_id": "day4:activity:6",
-      "activity_name": "Family outing to the park",
-      "activity_type": "Leisure",
-      "room": "outdoor",
-      "time_slot": "morning",
-      "start_time": "09:51",
-      "end_time": "11:50",
-      "duration_min": 119.1,
-      "event_names": [
-        "Family outing to the park"
-      ],
-      "event_types": [
-        "Leisure"
-      ]
-    },
-    {
-      "activity_id": "day2:activity:5",
-      "activity_name": "Family outing to the park",
-      "activity_type": "Outing",
-      "room": "outdoor",
-      "time_slot": "morning",
-      "start_time": "09:56",
-      "end_time": "11:55",
-      "duration_min": 119.1,
-      "event_names": [
-        "Family outing to the park"
-      ],
-      "event_types": [
-        "Outing"
-      ]
-    },
-    {
-      "activity_id": "day5:activity:7",
-      "activity_name": "Family Picnic",
-      "activity_type": "outing",
-      "room": "outdoor",
-      "time_slot": "morning",
-      "start_time": "10:05",
-      "end_time": "12:34",
-      "duration_min": 149.1,
-      "event_names": [
-        "Family Picnic"
-      ],
-      "event_types": [
-        "outing"
-      ]
-    },
-    {
-      "activity_id": "day3:activity:6",
-      "activity_name": "Jogging on the Treadmill",
-      "activity_type": "Exercise",
-      "room": "Living Room",
-      "time_slot": "morning",
-      "start_time": "10:15",
-      "end_time": "10:44",
-      "duration_min": 29.2,
-      "event_names": [
-        "Jogging on the Treadmill"
-      ],
-      "event_types": [
-        "Exercise"
-      ]
-    },
-    {
       "activity_id": "day1:activity:5",
       "activity_name": "Help with household chores",
       "activity_type": "Household",
       "room": "Living Room 1",
+      "sequence_group": "day1",
       "time_slot": "morning",
       "start_time": "10:16",
       "end_time": "10:43",
@@ -592,6 +184,7 @@
       "activity_name": "Lunch preparation and eating",
       "activity_type": "Household",
       "room": "Living Room 1",
+      "sequence_group": "day1",
       "time_slot": "morning",
       "start_time": "10:43",
       "end_time": "11:38",
@@ -606,29 +199,11 @@
       ]
     },
     {
-      "activity_id": "day3:activity:7",
-      "activity_name": "Baking Cookies",
-      "activity_type": "Cooking",
-      "room": "Kitchen",
-      "time_slot": "morning",
-      "start_time": "10:44",
-      "end_time": "11:41",
-      "duration_min": 57.3,
-      "event_names": [
-        "Gathering Ingredients",
-        "Mixing Dough",
-        "Baking Cookies"
-      ],
-      "event_types": [
-        "Preparation",
-        "Cooking"
-      ]
-    },
-    {
       "activity_id": "day1:activity:7",
       "activity_name": "Relaxing bath",
       "activity_type": "Personal",
       "room": "Bathroom",
+      "sequence_group": "day1",
       "time_slot": "noon",
       "start_time": "11:38",
       "end_time": "12:06",
@@ -641,68 +216,11 @@
       ]
     },
     {
-      "activity_id": "day3:activity:8",
-      "activity_name": "Lunch and Cleanup",
-      "activity_type": "Meal",
-      "room": "Living Room 1",
-      "time_slot": "noon",
-      "start_time": "11:41",
-      "end_time": "12:38",
-      "duration_min": 56.7,
-      "event_names": [
-        "Setting the Table and Serving Lunch",
-        "Eating Lunch",
-        "Cleaning Up After Lunch"
-      ],
-      "event_types": [
-        "Meal Preparation",
-        "Meal",
-        "Cleanup"
-      ]
-    },
-    {
-      "activity_id": "day4:activity:7",
-      "activity_name": "Lunch preparation and eating",
-      "activity_type": "Household",
-      "room": "Living Room 1",
-      "time_slot": "noon",
-      "start_time": "11:50",
-      "end_time": "12:32",
-      "duration_min": 41.8,
-      "event_names": [
-        "Gathering ingredients for lunch",
-        "Cooking lunch",
-        "Family dining"
-      ],
-      "event_types": [
-        "Household"
-      ]
-    },
-    {
-      "activity_id": "day2:activity:6",
-      "activity_name": "Lunch preparation and eating",
-      "activity_type": "Meal",
-      "room": "Living Room 1",
-      "time_slot": "noon",
-      "start_time": "11:55",
-      "end_time": "12:35",
-      "duration_min": 39.9,
-      "event_names": [
-        "Preparing lunch ingredients",
-        "Cooking lunch",
-        "Family lunch"
-      ],
-      "event_types": [
-        "Meal Preparation",
-        "Cooking",
-        "Dining"
-      ]
-    },
-    {
       "activity_id": "day1:activity:8",
       "activity_name": "Reading time",
       "activity_type": "Personal",
       "room": "Secondary Bedroom",
+      "sequence_group": "day1",
       "time_slot": "noon",
       "start_time": "12:06",
       "end_time": "12:35",
@@ -715,62 +233,11 @@
       ]
     },
     {
-      "activity_id": "day4:activity:8",
-      "activity_name": "Tidying up after lunch",
-      "activity_type": "Household",
-      "room": "Living Room 1",
-      "time_slot": "noon",
-      "start_time": "12:32",
-      "end_time": "12:44",
-      "duration_min": 12.2,
-      "event_names": [
-        "Clearing the dining table",
-        "Wiping the dining table",
-        "Final check of the dining table"
-      ],
-      "event_types": [
-        "Household"
-      ]
-    },
-    {
-      "activity_id": "day5:activity:8",
-      "activity_name": "Preparing Lunch",
-      "activity_type": "family",
-      "room": "Kitchen",
-      "time_slot": "noon",
-      "start_time": "12:34",
-      "end_time": "12:55",
-      "duration_min": 20.2,
-      "event_names": [
-        "Gathering ingredients",
-        "Cooking lunch",
-        "Cleaning up"
-      ],
-      "event_types": [
-        "family"
-      ]
-    },
-    {
-      "activity_id": "day2:activity:7",
-      "activity_name": "Relaxing bath",
-      "activity_type": "Personal",
-      "room": "Bathroom",
-      "time_slot": "noon",
-      "start_time": "12:35",
-      "end_time": "13:19",
-      "duration_min": 44.6,
-      "event_names": [
-        "Relaxing bath"
-      ],
-      "event_types": [
-        "Personal"
-      ]
-    },
-    {
       "activity_id": "day1:activity:9",
       "activity_name": "Visit to the park",
       "activity_type": "Outdoor",
       "room": "outdoor",
+      "sequence_group": "day1",
       "time_slot": "noon",
       "start_time": "12:35",
       "end_time": "14:34",
@@ -783,143 +250,11 @@
       ]
     },
     {
-      "activity_id": "day3:activity:9",
-      "activity_name": "Relaxing Bath",
-      "activity_type": "Personal Care",
-      "room": "Bathroom",
-      "time_slot": "noon",
-      "start_time": "12:38",
-      "end_time": "13:04",
-      "duration_min": 26.2,
-      "event_names": [
-        "Preparing for Bath",
-        "Taking a Relaxing Bath",
-        "Cleaning Up After Bath"
-      ],
-      "event_types": [
-        "Preparation",
-        "Personal Care",
-        "Cleanup"
-      ]
-    },
-    {
-      "activity_id": "day4:activity:9",
-      "activity_name": "Relaxing and daydreaming",
-      "activity_type": "Relaxation",
-      "room": "Secondary Bedroom",
-      "time_slot": "noon",
-      "start_time": "12:44",
-      "end_time": "13:39",
-      "duration_min": 55.1,
-      "event_names": [
-        "Lying on the bed and reading",
-        "Daydreaming while lying on the bed"
-      ],
-      "event_types": [
-        "Relaxation"
-      ]
-    },
-    {
-      "activity_id": "day5:activity:9",
-      "activity_name": "Lunch",
-      "activity_type": "family",
-      "room": "Living Room 1",
-      "time_slot": "noon",
-      "start_time": "12:55",
-      "end_time": "13:23",
-      "duration_min": 28.2,
-      "event_names": [
-        "Family lunch"
-      ],
-      "event_types": [
-        "family"
-      ]
-    },
-    {
-      "activity_id": "day3:activity:10",
-      "activity_name": "Homework and Study",
-      "activity_type": "Study",
-      "room": "Secondary Bedroom",
-      "time_slot": "noon",
-      "start_time": "13:04",
-      "end_time": "15:03",
-      "duration_min": 118.9,
-      "event_names": [
-        "Setting Up Homework Space",
-        "Working on Homework",
-        "Tidying Up Homework Space"
-      ],
-      "event_types": [
-        "Preparation",
-        "Study",
-        "Cleanup"
-      ]
-    },
-    {
-      "activity_id": "day2:activity:8",
-      "activity_name": "Homework and doodling",
-      "activity_type": "Study",
-      "room": "Secondary Bedroom",
-      "time_slot": "noon",
-      "start_time": "13:19",
-      "end_time": "15:19",
-      "duration_min": 119.7,
-      "event_names": [
-        "Focused homework session",
-        "Doodling break",
-        "Final homework session"
-      ],
-      "event_types": [
-        "Study",
-        "Creative"
-      ]
-    },
-    {
-      "activity_id": "day5:activity:10",
-      "activity_name": "Homework",
-      "activity_type": "study",
-      "room": "Secondary Bedroom",
-      "time_slot": "noon",
-      "start_time": "13:23",
-      "end_time": "15:16",
-      "duration_min": 113.1,
-      "event_names": [
-        "Setting up workspace",
-        "Working on homework",
-        "Tidying up workspace"
-      ],
-      "event_types": [
-        "preparation",
-        "study",
-        "organization"
-      ]
-    },
-    {
-      "activity_id": "day4:activity:10",
-      "activity_name": "Homework and doodling",
-      "activity_type": "Study",
-      "room": "Secondary Bedroom",
-      "time_slot": "noon",
-      "start_time": "13:39",
-      "end_time": "15:38",
-      "duration_min": 119.4,
-      "event_names": [
-        "Setting up for homework",
-        "Focusing on homework",
-        "Doodling during a break",
-        "Returning to homework"
-      ],
-      "event_types": [
-        "Preparation",
-        "Study",
-        "Relaxation"
-      ]
-    },
-    {
       "activity_id": "day1:activity:10",
       "activity_name": "Afternoon homework session",
       "activity_type": "Academic",
       "room": "Secondary Bedroom",
+      "sequence_group": "day1",
       "time_slot": "afternoon",
       "start_time": "14:34",
       "end_time": "16:33",
@@ -935,89 +270,11 @@
       ]
     },
     {
-      "activity_id": "day3:activity:11",
-      "activity_name": "Family Movie Time",
-      "activity_type": "Leisure",
-      "room": "Living Room",
-      "time_slot": "afternoon",
-      "start_time": "15:03",
-      "end_time": "17:01",
-      "duration_min": 118.1,
-      "event_names": [
-        "Setting Up for Movie Time",
-        "Watching the Movie",
-        "Tidying Up After Movie Time"
-      ],
-      "event_types": [
-        "Preparation",
-        "Leisure",
-        "Cleanup"
-      ]
-    },
-    {
-      "activity_id": "day5:activity:11",
-      "activity_name": "Family Movie Time",
-      "activity_type": "entertainment",
-      "room": "Living Room",
-      "time_slot": "afternoon",
-      "start_time": "15:16",
-      "end_time": "17:08",
-      "duration_min": 111.6,
-      "event_names": [
-        "Setting up for movie time",
-        "Watching the movie",
-        "Cleaning up after movie time"
-      ],
-      "event_types": [
-        "preparation",
-        "entertainment",
-        "organization"
-      ]
-    },
-    {
-      "activity_id": "day2:activity:9",
-      "activity_name": "Movie time with family",
-      "activity_type": "Entertainment",
-      "room": "Living Room",
-      "time_slot": "afternoon",
-      "start_time": "15:19",
-      "end_time": "17:14",
-      "duration_min": 114.8,
-      "event_names": [
-        "Setting up for movie time",
-        "Watching the movie with family",
-        "Cleaning up after movie time"
-      ],
-      "event_types": [
-        "Preparation",
-        "Entertainment",
-        "Cleanup"
-      ]
-    },
-    {
-      "activity_id": "day4:activity:11",
-      "activity_name": "Baking cookies",
-      "activity_type": "Creative",
-      "room": "Kitchen",
-      "time_slot": "afternoon",
-      "start_time": "15:38",
-      "end_time": "16:38",
-      "duration_min": 59.4,
-      "event_names": [
-        "Gathering ingredients for cookies",
-        "Mixing the cookie dough",
-        "Baking the cookies"
-      ],
-      "event_types": [
-        "Preparation",
-        "Execution"
-      ]
-    },
-    {
       "activity_id": "day1:activity:11",
       "activity_name": "Family movie time",
       "activity_type": "Entertainment",
       "room": "Living Room",
+      "sequence_group": "day1",
       "time_slot": "afternoon",
       "start_time": "16:33",
       "end_time": "18:29",
@@ -1034,58 +291,246 @@
       ]
     },
     {
-      "activity_id": "day4:activity:12",
-      "activity_name": "Family movie time",
-      "activity_type": "Leisure",
-      "room": "Living Room",
-      "time_slot": "afternoon",
-      "start_time": "16:38",
-      "end_time": "18:37",
-      "duration_min": 119.5,
+      "activity_id": "day1:activity:12",
+      "activity_name": "Dinner preparation and eating",
+      "activity_type": "Household",
+      "room": "Living Room 1",
+      "sequence_group": "day1",
+      "time_slot": "evening",
+      "start_time": "18:29",
+      "end_time": "19:23",
+      "duration_min": 54.6,
       "event_names": [
-        "Setting up for family movie time",
-        "Watching the movie with family"
+        "Preparing dinner ingredients",
+        "Cooking dinner",
+        "Eating dinner with family"
       ],
       "event_types": [
-        "Preparation",
-        "Execution"
+        "Household"
       ]
     },
     {
-      "activity_id": "day3:activity:12",
-      "activity_name": "Afternoon Snack",
+      "activity_id": "day1:activity:13",
+      "activity_name": "Evening jog on treadmill",
+      "activity_type": "Exercise",
+      "room": "Living Room",
+      "sequence_group": "day1",
+      "time_slot": "evening",
+      "start_time": "19:23",
+      "end_time": "19:52",
+      "duration_min": 29.1,
+      "event_names": [
+        "Jogging on treadmill"
+      ],
+      "event_types": [
+        "Exercise"
+      ]
+    },
+    {
+      "activity_id": "day1:activity:14",
+      "activity_name": "Nighttime reading",
+      "activity_type": "Personal",
+      "room": "Secondary Bedroom",
+      "sequence_group": "day1",
+      "time_slot": "evening",
+      "start_time": "19:52",
+      "end_time": "20:22",
+      "duration_min": 29.3,
+      "event_names": [
+        "Nighttime reading in bed"
+      ],
+      "event_types": [
+        "Personal"
+      ]
+    },
+    {
+      "activity_id": "day1:activity:15",
+      "activity_name": "Sleep",
+      "activity_type": "Personal",
+      "room": "Secondary Bedroom",
+      "sequence_group": "day1",
+      "time_slot": "evening",
+      "start_time": "20:22",
+      "end_time": "05:50",
+      "duration_min": 568.1,
+      "event_names": [
+        "Getting ready for sleep",
+        "Sleeping"
+      ],
+      "event_types": [
+        "Preparation",
+        "Rest"
+      ]
+    },
+    {
+      "activity_id": "day2:activity:1",
+      "activity_name": "Wake up and read",
+      "activity_type": "Personal",
+      "room": "Secondary Bedroom",
+      "sequence_group": "day2",
+      "time_slot": "morning",
+      "start_time": "06:30",
+      "end_time": "06:58",
+      "duration_min": 28.1,
+      "event_names": [
+        "Waking up",
+        "Selecting a book",
+        "Reading a book"
+      ],
+      "event_types": [
+        "Personal"
+      ]
+    },
+    {
+      "activity_id": "day2:activity:2",
+      "activity_name": "Breakfast preparation and eating",
       "activity_type": "Meal",
       "room": "Living Room 1",
-      "time_slot": "afternoon",
-      "start_time": "17:01",
-      "end_time": "17:31",
+      "sequence_group": "day2",
+      "time_slot": "morning",
+      "start_time": "06:58",
+      "end_time": "07:42",
+      "duration_min": 44.1,
+      "event_names": [
+        "Preparing breakfast ingredients",
+        "Cooking breakfast",
+        "Eating breakfast with family"
+      ],
+      "event_types": [
+        "Meal"
+      ]
+    },
+    {
+      "activity_id": "day2:activity:3",
+      "activity_name": "Jogging on treadmill",
+      "activity_type": "Exercise",
+      "room": "Living Room",
+      "sequence_group": "day2",
+      "time_slot": "morning",
+      "start_time": "07:42",
+      "end_time": "08:11",
       "duration_min": 29.6,
       "event_names": [
-        "Preparing Afternoon Snack",
-        "Enjoying Afternoon Snack"
+        "Jogging on treadmill"
+      ],
+      "event_types": [
+        "Exercise"
+      ]
+    },
+    {
+      "activity_id": "day2:activity:4",
+      "activity_name": "Sketching and painting",
+      "activity_type": "Hobby",
+      "room": "Secondary Bedroom",
+      "sequence_group": "day2",
+      "time_slot": "morning",
+      "start_time": "08:11",
+      "end_time": "09:56",
+      "duration_min": 104.2,
+      "event_names": [
+        "Setting up sketching materials",
+        "Sketching initial outlines",
+        "Painting and adding details"
+      ],
+      "event_types": [
+        "Preparation",
+        "Creative Work"
+      ]
+    },
+    {
+      "activity_id": "day2:activity:5",
+      "activity_name": "Family outing to the park",
+      "activity_type": "Outing",
+      "room": "outdoor",
+      "sequence_group": "day2",
+      "time_slot": "morning",
+      "start_time": "09:56",
+      "end_time": "11:55",
+      "duration_min": 119.1,
+      "event_names": [
+        "Family outing to the park"
+      ],
+      "event_types": [
+        "Outing"
+      ]
+    },
+    {
+      "activity_id": "day2:activity:6",
+      "activity_name": "Lunch preparation and eating",
+      "activity_type": "Meal",
+      "room": "Living Room 1",
+      "sequence_group": "day2",
+      "time_slot": "noon",
+      "start_time": "11:55",
+      "end_time": "12:35",
+      "duration_min": 39.9,
+      "event_names": [
+        "Preparing lunch ingredients",
+        "Cooking lunch",
+        "Family lunch"
       ],
       "event_types": [
         "Meal Preparation",
+        "Cooking",
         "Dining"
       ]
     },
     {
-      "activity_id": "day5:activity:12",
-      "activity_name": "Baking Cookies",
-      "activity_type": "family",
-      "room": "Kitchen",
-      "time_slot": "afternoon",
-      "start_time": "17:08",
-      "end_time": "17:58",
-      "duration_min": 50.6,
+      "activity_id": "day2:activity:7",
+      "activity_name": "Relaxing bath",
+      "activity_type": "Personal",
+      "room": "Bathroom",
+      "sequence_group": "day2",
+      "time_slot": "noon",
+      "start_time": "12:35",
+      "end_time": "13:19",
+      "duration_min": 44.6,
       "event_names": [
-        "Gathering ingredients for cookies",
-        "Mixing ingredients",
-        "Shaping and baking cookies"
+        "Relaxing bath"
       ],
       "event_types": [
-        "preparation",
-        "cooking"
+        "Personal"
+      ]
+    },
+    {
+      "activity_id": "day2:activity:8",
+      "activity_name": "Homework and doodling",
+      "activity_type": "Study",
+      "room": "Secondary Bedroom",
+      "sequence_group": "day2",
+      "time_slot": "noon",
+      "start_time": "13:19",
+      "end_time": "15:19",
+      "duration_min": 119.7,
+      "event_names": [
+        "Focused homework session",
+        "Doodling break",
+        "Final homework session"
+      ],
+      "event_types": [
+        "Study",
+        "Creative"
+      ]
+    },
+    {
+      "activity_id": "day2:activity:9",
+      "activity_name": "Movie time with family",
+      "activity_type": "Entertainment",
+      "room": "Living Room",
+      "sequence_group": "day2",
+      "time_slot": "afternoon",
+      "start_time": "15:19",
+      "end_time": "17:14",
+      "duration_min": 114.8,
+      "event_names": [
+        "Setting up for movie time",
+        "Watching the movie with family",
+        "Cleaning up after movie time"
+      ],
+      "event_types": [
+        "Preparation",
+        "Entertainment",
+        "Cleanup"
       ]
     },
     {
@@ -1093,6 +538,7 @@
       "activity_name": "Dinner preparation and eating",
       "activity_type": "Meal",
       "room": "Living Room 1",
+      "sequence_group": "day2",
       "time_slot": "afternoon",
       "start_time": "17:14",
       "end_time": "17:59",
@@ -1109,43 +555,11 @@
       ]
     },
     {
-      "activity_id": "day3:activity:13",
-      "activity_name": "Outdoor Sketching",
-      "activity_type": "Creative",
-      "room": "outdoor",
-      "time_slot": "afternoon",
-      "start_time": "17:31",
-      "end_time": "19:00",
-      "duration_min": 89.8,
-      "event_names": [
-        "Outdoor Sketching"
-      ],
-      "event_types": [
-        "Creative"
-      ]
-    },
-    {
-      "activity_id": "day5:activity:13",
-      "activity_name": "Setting and Clearing Dinner Table",
-      "activity_type": "chores",
-      "room": "Living Room 1",
-      "time_slot": "afternoon",
-      "start_time": "17:58",
-      "end_time": "18:23",
-      "duration_min": 24.6,
-      "event_names": [
-        "Setting the dining table",
-        "Clearing the dining table"
-      ],
-      "event_types": [
-        "chores"
-      ]
-    },
-    {
       "activity_id": "day2:activity:11",
       "activity_name": "Tidy up dining table",
       "activity_type": "Chore",
       "room": "Living Room 1",
+      "sequence_group": "day2",
       "time_slot": "afternoon",
       "start_time": "17:59",
       "end_time": "18:11",
@@ -1163,6 +577,7 @@
       "activity_name": "Evening sketching",
       "activity_type": "Hobby",
       "room": "Secondary Bedroom",
+      "sequence_group": "day2",
       "time_slot": "evening",
       "start_time": "18:11",
       "end_time": "19:36",
@@ -1179,74 +594,310 @@
       ]
     },
     {
-      "activity_id": "day5:activity:14",
-      "activity_name": "Dinner",
-      "activity_type": "family",
-      "room": "Living Room 1",
+      "activity_id": "day2:activity:13",
+      "activity_name": "Prepare for bed",
+      "activity_type": "Personal",
+      "room": "Bathroom",
+      "sequence_group": "day2",
       "time_slot": "evening",
-      "start_time": "18:23",
-      "end_time": "18:52",
-      "duration_min": 29.1,
+      "start_time": "19:36",
+      "end_time": "20:04",
+      "duration_min": 27.6,
       "event_names": [
-        "Having dinner with family"
+        "Brushing teeth",
+        "Changing into pajamas"
       ],
       "event_types": [
-        "family"
+        "Personal"
       ]
     },
     {
-      "activity_id": "day1:activity:12",
-      "activity_name": "Dinner preparation and eating",
-      "activity_type": "Household",
-      "room": "Living Room 1",
+      "activity_id": "day2:activity:14",
+      "activity_name": "Reading before sleep",
+      "activity_type": "Personal",
+      "room": "Secondary Bedroom",
+      "sequence_group": "day2",
       "time_slot": "evening",
-      "start_time": "18:29",
-      "end_time": "19:23",
-      "duration_min": 54.6,
+      "start_time": "20:04",
+      "end_time": "21:03",
+      "duration_min": 59.0,
       "event_names": [
-        "Preparing dinner ingredients",
-        "Cooking dinner",
-        "Eating dinner with family"
+        "Picking up the book",
+        "Reading in bed",
+        "Returning the book"
       ],
       "event_types": [
-        "Household"
+        "Personal"
       ]
     },
     {
-      "activity_id": "day4:activity:13",
-      "activity_name": "Dinner preparation and eating",
-      "activity_type": "Household",
-      "room": "Living Room 1",
+      "activity_id": "day2:activity:15",
+      "activity_name": "Sleep",
+      "activity_type": "Rest",
+      "room": "Secondary Bedroom",
+      "sequence_group": "day2",
       "time_slot": "evening",
-      "start_time": "18:37",
-      "end_time": "19:22",
-      "duration_min": 44.4,
+      "start_time": "21:03",
+      "end_time": "06:01",
+      "duration_min": 538.0,
       "event_names": [
-        "Gathering dinner ingredients",
-        "Cooking dinner",
-        "Family dinner"
+        "Going to bed",
+        "Sleeping",
+        "Waking up"
+      ],
+      "event_types": [
+        "Rest"
+      ]
+    },
+    {
+      "activity_id": "day3:activity:1",
+      "activity_name": "Wake Up and Freshen Up",
+      "activity_type": "Personal Care",
+      "room": "Bathroom",
+      "sequence_group": "day3",
+      "time_slot": "morning",
+      "start_time": "06:30",
+      "end_time": "06:39",
+      "duration_min": 9.1,
+      "event_names": [
+        "Using Toilet",
+        "Washing Face"
+      ],
+      "event_types": [
+        "Personal Care"
+      ]
+    },
+    {
+      "activity_id": "day3:activity:2",
+      "activity_name": "Morning Reading",
+      "activity_type": "Leisure",
+      "room": "Secondary Bedroom",
+      "sequence_group": "day3",
+      "time_slot": "morning",
+      "start_time": "06:39",
+      "end_time": "07:25",
+      "duration_min": 46.2,
+      "event_names": [
+        "Morning Reading"
+      ],
+      "event_types": [
+        "Leisure"
+      ]
+    },
+    {
+      "activity_id": "day3:activity:3",
+      "activity_name": "Breakfast Preparation and Eating",
+      "activity_type": "Meal",
+      "room": "Living Room 1",
+      "sequence_group": "day3",
+      "time_slot": "morning",
+      "start_time": "07:25",
+      "end_time": "07:49",
+      "duration_min": 24.4,
+      "event_names": [
+        "Preparing Breakfast Ingredients",
+        "Cooking Breakfast",
+        "Family Breakfast"
+      ],
+      "event_types": [
+        "Meal Preparation",
+        "Meal"
+      ]
+    },
+    {
+      "activity_id": "day3:activity:4",
+      "activity_name": "Sketching and Watercolor Painting",
+      "activity_type": "Creative",
+      "room": "Secondary Bedroom",
+      "sequence_group": "day3",
+      "time_slot": "morning",
+      "start_time": "07:49",
+      "end_time": "09:47",
+      "duration_min": 118.1,
+      "event_names": [
+        "Setting Up Sketching Materials",
+        "Sketching and Painting",
+        "Cleaning Up Art Supplies"
       ],
       "event_types": [
         "Preparation",
-        "Execution"
+        "Creative Work",
+        "Cleanup"
       ]
     },
     {
-      "activity_id": "day5:activity:15",
-      "activity_name": "Evening Bath",
-      "activity_type": "self-care",
-      "room": "Bathroom",
-      "time_slot": "evening",
-      "start_time": "18:52",
-      "end_time": "19:49",
-      "duration_min": 57.0,
+      "activity_id": "day3:activity:5",
+      "activity_name": "Household Chores",
+      "activity_type": "Chores",
+      "room": "Living Room 1",
+      "sequence_group": "day3",
+      "time_slot": "morning",
+      "start_time": "09:47",
+      "end_time": "10:15",
+      "duration_min": 27.4,
       "event_names": [
-        "Preparing for bath",
-        "Taking a bath",
-        "Drying off and tidying up"
+        "Clearing the Dining Table",
+        "Wiping the Dining Table"
       ],
       "event_types": [
-        "self-care"
+        "Cleanup"
+      ]
+    },
+    {
+      "activity_id": "day3:activity:6",
+      "activity_name": "Jogging on the Treadmill",
+      "activity_type": "Exercise",
+      "room": "Living Room",
+      "sequence_group": "day3",
+      "time_slot": "morning",
+      "start_time": "10:15",
+      "end_time": "10:44",
+      "duration_min": 29.2,
+      "event_names": [
+        "Jogging on the Treadmill"
+      ],
+      "event_types": [
+        "Exercise"
+      ]
+    },
+    {
+      "activity_id": "day3:activity:7",
+      "activity_name": "Baking Cookies",
+      "activity_type": "Cooking",
+      "room": "Kitchen",
+      "sequence_group": "day3",
+      "time_slot": "morning",
+      "start_time": "10:44",
+      "end_time": "11:41",
+      "duration_min": 57.3,
+      "event_names": [
+        "Gathering Ingredients",
+        "Mixing Dough",
+        "Baking Cookies"
+      ],
+      "event_types": [
+        "Preparation",
+        "Cooking"
+      ]
+    },
+    {
+      "activity_id": "day3:activity:8",
+      "activity_name": "Lunch and Cleanup",
+      "activity_type": "Meal",
+      "room": "Living Room 1",
+      "sequence_group": "day3",
+      "time_slot": "noon",
+      "start_time": "11:41",
+      "end_time": "12:38",
+      "duration_min": 56.7,
+      "event_names": [
+        "Setting the Table and Serving Lunch",
+        "Eating Lunch",
+        "Cleaning Up After Lunch"
+      ],
+      "event_types": [
+        "Meal Preparation",
+        "Meal",
+        "Cleanup"
+      ]
+    },
+    {
+      "activity_id": "day3:activity:9",
+      "activity_name": "Relaxing Bath",
+      "activity_type": "Personal Care",
+      "room": "Bathroom",
+      "sequence_group": "day3",
+      "time_slot": "noon",
+      "start_time": "12:38",
+      "end_time": "13:04",
+      "duration_min": 26.2,
+      "event_names": [
+        "Preparing for Bath",
+        "Taking a Relaxing Bath",
+        "Cleaning Up After Bath"
+      ],
+      "event_types": [
+        "Preparation",
+        "Personal Care",
+        "Cleanup"
+      ]
+    },
+    {
+      "activity_id": "day3:activity:10",
+      "activity_name": "Homework and Study",
+      "activity_type": "Study",
+      "room": "Secondary Bedroom",
+      "sequence_group": "day3",
+      "time_slot": "noon",
+      "start_time": "13:04",
+      "end_time": "15:03",
+      "duration_min": 118.9,
+      "event_names": [
+        "Setting Up Homework Space",
+        "Working on Homework",
+        "Tidying Up Homework Space"
+      ],
+      "event_types": [
+        "Preparation",
+        "Study",
+        "Cleanup"
+      ]
+    },
+    {
+      "activity_id": "day3:activity:11",
+      "activity_name": "Family Movie Time",
+      "activity_type": "Leisure",
+      "room": "Living Room",
+      "sequence_group": "day3",
+      "time_slot": "afternoon",
+      "start_time": "15:03",
+      "end_time": "17:01",
+      "duration_min": 118.1,
+      "event_names": [
+        "Setting Up for Movie Time",
+        "Watching the Movie",
+        "Tidying Up After Movie Time"
+      ],
+      "event_types": [
+        "Preparation",
+        "Leisure",
+        "Cleanup"
+      ]
+    },
+    {
+      "activity_id": "day3:activity:12",
+      "activity_name": "Afternoon Snack",
+      "activity_type": "Meal",
+      "room": "Living Room 1",
+      "sequence_group": "day3",
+      "time_slot": "afternoon",
+      "start_time": "17:01",
+      "end_time": "17:31",
+      "duration_min": 29.6,
+      "event_names": [
+        "Preparing Afternoon Snack",
+        "Enjoying Afternoon Snack"
+      ],
+      "event_types": [
+        "Meal Preparation",
+        "Dining"
+      ]
+    },
+    {
+      "activity_id": "day3:activity:13",
+      "activity_name": "Outdoor Sketching",
+      "activity_type": "Creative",
+      "room": "outdoor",
+      "sequence_group": "day3",
+      "time_slot": "afternoon",
+      "start_time": "17:31",
+      "end_time": "19:00",
+      "duration_min": 89.8,
+      "event_names": [
+        "Outdoor Sketching"
+      ],
+      "event_types": [
+        "Creative"
       ]
     },
     {
@@ -1254,6 +905,7 @@
       "activity_name": "Dinner and Family Time",
       "activity_type": "Meal",
       "room": "Living Room 1",
+      "sequence_group": "day3",
       "time_slot": "evening",
       "start_time": "19:00",
       "end_time": "19:59",
@@ -1270,10 +922,313 @@
       ]
     },
     {
+      "activity_id": "day3:activity:15",
+      "activity_name": "Evening Reading",
+      "activity_type": "Leisure",
+      "room": "Secondary Bedroom",
+      "sequence_group": "day3",
+      "time_slot": "evening",
+      "start_time": "19:59",
+      "end_time": "20:29",
+      "duration_min": 29.9,
+      "event_names": [
+        "Evening Reading"
+      ],
+      "event_types": [
+        "Leisure"
+      ]
+    },
+    {
+      "activity_id": "day3:activity:16",
+      "activity_name": "Nighttime Routine",
+      "activity_type": "Personal Care",
+      "room": "Bathroom",
+      "sequence_group": "day3",
+      "time_slot": "evening",
+      "start_time": "20:29",
+      "end_time": "20:57",
+      "duration_min": 27.2,
+      "event_names": [
+        "Brushing Teeth",
+        "Washing Face",
+        "Preparing for Sleep"
+      ],
+      "event_types": [
+        "Personal Care"
+      ]
+    },
+    {
+      "activity_id": "day3:activity:17",
+      "activity_name": "Bedtime",
+      "activity_type": "Rest",
+      "room": "Secondary Bedroom",
+      "sequence_group": "day3",
+      "time_slot": "evening",
+      "start_time": "20:57",
+      "end_time": "05:53",
+      "duration_min": 536.2,
+      "event_names": [
+        "Getting into Bed",
+        "Falling Asleep",
+        "Sleeping"
+      ],
+      "event_types": [
+        "Transition to Rest",
+        "Rest"
+      ]
+    },
+    {
+      "activity_id": "day4:activity:1",
+      "activity_name": "Waking up and reading",
+      "activity_type": "Personal",
+      "room": "Secondary Bedroom",
+      "sequence_group": "day4",
+      "time_slot": "morning",
+      "start_time": "06:30",
+      "end_time": "06:59",
+      "duration_min": 29.1,
+      "event_names": [
+        "Waking up and adjusting",
+        "Reading in bed"
+      ],
+      "event_types": [
+        "Personal"
+      ]
+    },
+    {
+      "activity_id": "day4:activity:2",
+      "activity_name": "Breakfast preparation and eating",
+      "activity_type": "Household",
+      "room": "Living Room 1",
+      "sequence_group": "day4",
+      "time_slot": "morning",
+      "start_time": "06:59",
+      "end_time": "07:24",
+      "duration_min": 25.4,
+      "event_names": [
+        "Gathering breakfast ingredients",
+        "Cooking breakfast",
+        "Eating breakfast with family"
+      ],
+      "event_types": [
+        "Household"
+      ]
+    },
+    {
+      "activity_id": "day4:activity:3",
+      "activity_name": "Jogging on the treadmill",
+      "activity_type": "Exercise",
+      "room": "Living Room",
+      "sequence_group": "day4",
+      "time_slot": "morning",
+      "start_time": "07:24",
+      "end_time": "07:53",
+      "duration_min": 29.1,
+      "event_names": [
+        "Jogging on the treadmill"
+      ],
+      "event_types": [
+        "Exercise"
+      ]
+    },
+    {
+      "activity_id": "day4:activity:4",
+      "activity_name": "Shower and getting ready",
+      "activity_type": "Personal",
+      "room": "Bathroom",
+      "sequence_group": "day4",
+      "time_slot": "morning",
+      "start_time": "07:53",
+      "end_time": "08:22",
+      "duration_min": 28.6,
+      "event_names": [
+        "Taking a shower",
+        "Grooming and getting ready"
+      ],
+      "event_types": [
+        "Personal"
+      ]
+    },
+    {
+      "activity_id": "day4:activity:5",
+      "activity_name": "Drawing and sketching",
+      "activity_type": "Creative",
+      "room": "Secondary Bedroom",
+      "sequence_group": "day4",
+      "time_slot": "morning",
+      "start_time": "08:22",
+      "end_time": "09:51",
+      "duration_min": 89.2,
+      "event_names": [
+        "Setting up art materials",
+        "Sketching ideas",
+        "Watercolor painting"
+      ],
+      "event_types": [
+        "Preparation",
+        "Creative"
+      ]
+    },
+    {
+      "activity_id": "day4:activity:6",
+      "activity_name": "Family outing to the park",
+      "activity_type": "Leisure",
+      "room": "outdoor",
+      "sequence_group": "day4",
+      "time_slot": "morning",
+      "start_time": "09:51",
+      "end_time": "11:50",
+      "duration_min": 119.1,
+      "event_names": [
+        "Family outing to the park"
+      ],
+      "event_types": [
+        "Leisure"
+      ]
+    },
+    {
+      "activity_id": "day4:activity:7",
+      "activity_name": "Lunch preparation and eating",
+      "activity_type": "Household",
+      "room": "Living Room 1",
+      "sequence_group": "day4",
+      "time_slot": "noon",
+      "start_time": "11:50",
+      "end_time": "12:32",
+      "duration_min": 41.8,
+      "event_names": [
+        "Gathering ingredients for lunch",
+        "Cooking lunch",
+        "Family dining"
+      ],
+      "event_types": [
+        "Household"
+      ]
+    },
+    {
+      "activity_id": "day4:activity:8",
+      "activity_name": "Tidying up after lunch",
+      "activity_type": "Household",
+      "room": "Living Room 1",
+      "sequence_group": "day4",
+      "time_slot": "noon",
+      "start_time": "12:32",
+      "end_time": "12:44",
+      "duration_min": 12.2,
+      "event_names": [
+        "Clearing the dining table",
+        "Wiping the dining table",
+        "Final check of the dining table"
+      ],
+      "event_types": [
+        "Household"
+      ]
+    },
+    {
+      "activity_id": "day4:activity:9",
+      "activity_name": "Relaxing and daydreaming",
+      "activity_type": "Relaxation",
+      "room": "Secondary Bedroom",
+      "sequence_group": "day4",
+      "time_slot": "noon",
+      "start_time": "12:44",
+      "end_time": "13:39",
+      "duration_min": 55.1,
+      "event_names": [
+        "Lying on the bed and reading",
+        "Daydreaming while lying on the bed"
+      ],
+      "event_types": [
+        "Relaxation"
+      ]
+    },
+    {
+      "activity_id": "day4:activity:10",
+      "activity_name": "Homework and doodling",
+      "activity_type": "Study",
+      "room": "Secondary Bedroom",
+      "sequence_group": "day4",
+      "time_slot": "noon",
+      "start_time": "13:39",
+      "end_time": "15:38",
+      "duration_min": 119.4,
+      "event_names": [
+        "Setting up for homework",
+        "Focusing on homework",
+        "Doodling during a break",
+        "Returning to homework"
+      ],
+      "event_types": [
+        "Preparation",
+        "Study",
+        "Relaxation"
+      ]
+    },
+    {
+      "activity_id": "day4:activity:11",
+      "activity_name": "Baking cookies",
+      "activity_type": "Creative",
+      "room": "Kitchen",
+      "sequence_group": "day4",
+      "time_slot": "afternoon",
+      "start_time": "15:38",
+      "end_time": "16:38",
+      "duration_min": 59.4,
+      "event_names": [
+        "Gathering ingredients for cookies",
+        "Mixing the cookie dough",
+        "Baking the cookies"
+      ],
+      "event_types": [
+        "Preparation",
+        "Execution"
+      ]
+    },
+    {
+      "activity_id": "day4:activity:12",
+      "activity_name": "Family movie time",
+      "activity_type": "Leisure",
+      "room": "Living Room",
+      "sequence_group": "day4",
+      "time_slot": "afternoon",
+      "start_time": "16:38",
+      "end_time": "18:37",
+      "duration_min": 119.5,
+      "event_names": [
+        "Setting up for family movie time",
+        "Watching the movie with family"
+      ],
+      "event_types": [
+        "Preparation",
+        "Execution"
+      ]
+    },
+    {
+      "activity_id": "day4:activity:13",
+      "activity_name": "Dinner preparation and eating",
+      "activity_type": "Household",
+      "room": "Living Room 1",
+      "sequence_group": "day4",
+      "time_slot": "evening",
+      "start_time": "18:37",
+      "end_time": "19:22",
+      "duration_min": 44.4,
+      "event_names": [
+        "Gathering dinner ingredients",
+        "Cooking dinner",
+        "Family dinner"
+      ],
+      "event_types": [
+        "Preparation",
+        "Execution"
+      ]
+    },
+    {
       "activity_id": "day4:activity:14",
       "activity_name": "Tidying up after dinner",
       "activity_type": "Household",
       "room": "Living Room 1",
+      "sequence_group": "day4",
       "time_slot": "evening",
       "start_time": "19:22",
       "end_time": "19:35",
@@ -1288,26 +1243,11 @@
       ]
     },
     {
-      "activity_id": "day1:activity:13",
-      "activity_name": "Evening jog on treadmill",
-      "activity_type": "Exercise",
-      "room": "Living Room",
-      "time_slot": "evening",
-      "start_time": "19:23",
-      "end_time": "19:52",
-      "duration_min": 29.1,
-      "event_names": [
-        "Jogging on treadmill"
-      ],
-      "event_types": [
-        "Exercise"
-      ]
-    },
-    {
       "activity_id": "day4:activity:15",
       "activity_name": "Long bath and relaxation",
       "activity_type": "Personal",
       "room": "Bathroom",
+      "sequence_group": "day4",
       "time_slot": "evening",
       "start_time": "19:35",
       "end_time": "20:19",
@@ -1324,94 +1264,11 @@
       ]
     },
     {
-      "activity_id": "day2:activity:13",
-      "activity_name": "Prepare for bed",
-      "activity_type": "Personal",
-      "room": "Bathroom",
-      "time_slot": "evening",
-      "start_time": "19:36",
-      "end_time": "20:04",
-      "duration_min": 27.6,
-      "event_names": [
-        "Brushing teeth",
-        "Changing into pajamas"
-      ],
-      "event_types": [
-        "Personal"
-      ]
-    },
-    {
-      "activity_id": "day5:activity:16",
-      "activity_name": "Bedtime Reading",
-      "activity_type": "leisure",
-      "room": "Secondary Bedroom",
-      "time_slot": "evening",
-      "start_time": "19:49",
-      "end_time": "20:47",
-      "duration_min": 58.2,
-      "event_names": [
-        "Selecting a graphic novel",
-        "Reading in bed"
-      ],
-      "event_types": [
-        "leisure"
-      ]
-    },
-    {
-      "activity_id": "day1:activity:14",
-      "activity_name": "Nighttime reading",
-      "activity_type": "Personal",
-      "room": "Secondary Bedroom",
-      "time_slot": "evening",
-      "start_time": "19:52",
-      "end_time": "20:22",
-      "duration_min": 29.3,
-      "event_names": [
-        "Nighttime reading in bed"
-      ],
-      "event_types": [
-        "Personal"
-      ]
-    },
-    {
-      "activity_id": "day3:activity:15",
-      "activity_name": "Evening Reading",
-      "activity_type": "Leisure",
-      "room": "Secondary Bedroom",
-      "time_slot": "evening",
-      "start_time": "19:59",
-      "end_time": "20:29",
-      "duration_min": 29.9,
-      "event_names": [
-        "Evening Reading"
-      ],
-      "event_types": [
-        "Leisure"
-      ]
-    },
-    {
-      "activity_id": "day2:activity:14",
-      "activity_name": "Reading before sleep",
-      "activity_type": "Personal",
-      "room": "Secondary Bedroom",
-      "time_slot": "evening",
-      "start_time": "20:04",
-      "end_time": "21:03",
-      "duration_min": 59.0,
-      "event_names": [
-        "Picking up the book",
-        "Reading in bed",
-        "Returning the book"
-      ],
-      "event_types": [
-        "Personal"
-      ]
-    },
-    {
       "activity_id": "day4:activity:16",
       "activity_name": "Reading before bed",
       "activity_type": "Relaxation",
       "room": "Secondary Bedroom",
+      "sequence_group": "day4",
       "time_slot": "evening",
       "start_time": "20:19",
       "end_time": "21:02",
@@ -1428,82 +1285,11 @@
       ]
     },
     {
-      "activity_id": "day1:activity:15",
-      "activity_name": "Sleep",
-      "activity_type": "Personal",
-      "room": "Secondary Bedroom",
-      "time_slot": "evening",
-      "start_time": "20:22",
-      "end_time": "05:50",
-      "duration_min": 568.1,
-      "event_names": [
-        "Getting ready for sleep",
-        "Sleeping"
-      ],
-      "event_types": [
-        "Preparation",
-        "Rest"
-      ]
-    },
-    {
-      "activity_id": "day3:activity:16",
-      "activity_name": "Nighttime Routine",
-      "activity_type": "Personal Care",
-      "room": "Bathroom",
-      "time_slot": "evening",
-      "start_time": "20:29",
-      "end_time": "20:57",
-      "duration_min": 27.2,
-      "event_names": [
-        "Brushing Teeth",
-        "Washing Face",
-        "Preparing for Sleep"
-      ],
-      "event_types": [
-        "Personal Care"
-      ]
-    },
-    {
-      "activity_id": "day5:activity:17",
-      "activity_name": "Sleep",
-      "activity_type": "rest",
-      "room": "Secondary Bedroom",
-      "time_slot": "evening",
-      "start_time": "20:47",
-      "end_time": "05:17",
-      "duration_min": 510.0,
-      "event_names": [
-        "Getting into bed",
-        "Sleeping"
-      ],
-      "event_types": [
-        "rest"
-      ]
-    },
-    {
-      "activity_id": "day3:activity:17",
-      "activity_name": "Bedtime",
-      "activity_type": "Rest",
-      "room": "Secondary Bedroom",
-      "time_slot": "evening",
-      "start_time": "20:57",
-      "end_time": "05:53",
-      "duration_min": 536.2,
-      "event_names": [
-        "Getting into Bed",
-        "Falling Asleep",
-        "Sleeping"
-      ],
-      "event_types": [
-        "Transition to Rest",
-        "Rest"
-      ]
-    },
-    {
       "activity_id": "day4:activity:17",
       "activity_name": "Finishing homework",
       "activity_type": "Study",
       "room": "Secondary Bedroom",
+      "sequence_group": "day4",
       "time_slot": "evening",
       "start_time": "21:02",
       "end_time": "22:27",
@@ -1520,28 +1306,11 @@
       ]
     },
     {
-      "activity_id": "day2:activity:15",
-      "activity_name": "Sleep",
-      "activity_type": "Rest",
-      "room": "Secondary Bedroom",
-      "time_slot": "evening",
-      "start_time": "21:03",
-      "end_time": "06:01",
-      "duration_min": 538.0,
-      "event_names": [
-        "Going to bed",
-        "Sleeping",
-        "Waking up"
-      ],
-      "event_types": [
-        "Rest"
-      ]
-    },
-    {
       "activity_id": "day4:activity:18",
       "activity_name": "Sleeping",
       "activity_type": "Rest",
       "room": "Secondary Bedroom",
+      "sequence_group": "day4",
       "time_slot": "night",
       "start_time": "22:27",
       "end_time": "05:56",
@@ -1554,90 +1323,395 @@
         "Preparation",
         "Execution"
       ]
+    },
+    {
+      "activity_id": "day5:activity:1",
+      "activity_name": "Morning Reading",
+      "activity_type": "leisure",
+      "room": "Secondary Bedroom",
+      "sequence_group": "day5",
+      "time_slot": "morning",
+      "start_time": "06:30",
+      "end_time": "06:58",
+      "duration_min": 28.1,
+      "event_names": [
+        "Waking up and stretching",
+        "Reading a fantasy novel in bed"
+      ],
+      "event_types": [
+        "leisure"
+      ]
+    },
+    {
+      "activity_id": "day5:activity:2",
+      "activity_name": "Preparing Breakfast",
+      "activity_type": "family",
+      "room": "Kitchen",
+      "sequence_group": "day5",
+      "time_slot": "morning",
+      "start_time": "06:58",
+      "end_time": "07:18",
+      "duration_min": 20.6,
+      "event_names": [
+        "Gathering ingredients and utensils",
+        "Cooking breakfast",
+        "Cleaning up"
+      ],
+      "event_types": [
+        "family"
+      ]
+    },
+    {
+      "activity_id": "day5:activity:3",
+      "activity_name": "Breakfast",
+      "activity_type": "family",
+      "room": "Living Room 1",
+      "sequence_group": "day5",
+      "time_slot": "morning",
+      "start_time": "07:18",
+      "end_time": "07:47",
+      "duration_min": 29.1,
+      "event_names": [
+        "Having breakfast"
+      ],
+      "event_types": [
+        "family"
+      ]
+    },
+    {
+      "activity_id": "day5:activity:4",
+      "activity_name": "Jogging",
+      "activity_type": "exercise",
+      "room": "Living Room",
+      "sequence_group": "day5",
+      "time_slot": "morning",
+      "start_time": "07:47",
+      "end_time": "08:16",
+      "duration_min": 29.1,
+      "event_names": [
+        "Jogging on the treadmill"
+      ],
+      "event_types": [
+        "exercise"
+      ]
+    },
+    {
+      "activity_id": "day5:activity:5",
+      "activity_name": "Shower and Getting Ready",
+      "activity_type": "self-care",
+      "room": "Bathroom",
+      "sequence_group": "day5",
+      "time_slot": "morning",
+      "start_time": "08:16",
+      "end_time": "08:42",
+      "duration_min": 25.8,
+      "event_names": [
+        "Taking a shower",
+        "Getting ready for the day"
+      ],
+      "event_types": [
+        "self-care"
+      ]
+    },
+    {
+      "activity_id": "day5:activity:6",
+      "activity_name": "Sketching",
+      "activity_type": "creative",
+      "room": "Secondary Bedroom",
+      "sequence_group": "day5",
+      "time_slot": "morning",
+      "start_time": "08:42",
+      "end_time": "10:05",
+      "duration_min": 83.0,
+      "event_names": [
+        "Setting up sketching materials",
+        "Sketching in the sketchbook",
+        "Tidying up sketching materials"
+      ],
+      "event_types": [
+        "creative"
+      ]
+    },
+    {
+      "activity_id": "day5:activity:7",
+      "activity_name": "Family Picnic",
+      "activity_type": "outing",
+      "room": "outdoor",
+      "sequence_group": "day5",
+      "time_slot": "morning",
+      "start_time": "10:05",
+      "end_time": "12:34",
+      "duration_min": 149.1,
+      "event_names": [
+        "Family Picnic"
+      ],
+      "event_types": [
+        "outing"
+      ]
+    },
+    {
+      "activity_id": "day5:activity:8",
+      "activity_name": "Preparing Lunch",
+      "activity_type": "family",
+      "room": "Kitchen",
+      "sequence_group": "day5",
+      "time_slot": "noon",
+      "start_time": "12:34",
+      "end_time": "12:55",
+      "duration_min": 20.2,
+      "event_names": [
+        "Gathering ingredients",
+        "Cooking lunch",
+        "Cleaning up"
+      ],
+      "event_types": [
+        "family"
+      ]
+    },
+    {
+      "activity_id": "day5:activity:9",
+      "activity_name": "Lunch",
+      "activity_type": "family",
+      "room": "Living Room 1",
+      "sequence_group": "day5",
+      "time_slot": "noon",
+      "start_time": "12:55",
+      "end_time": "13:23",
+      "duration_min": 28.2,
+      "event_names": [
+        "Family lunch"
+      ],
+      "event_types": [
+        "family"
+      ]
+    },
+    {
+      "activity_id": "day5:activity:10",
+      "activity_name": "Homework",
+      "activity_type": "study",
+      "room": "Secondary Bedroom",
+      "sequence_group": "day5",
+      "time_slot": "noon",
+      "start_time": "13:23",
+      "end_time": "15:16",
+      "duration_min": 113.1,
+      "event_names": [
+        "Setting up workspace",
+        "Working on homework",
+        "Tidying up workspace"
+      ],
+      "event_types": [
+        "preparation",
+        "study",
+        "organization"
+      ]
+    },
+    {
+      "activity_id": "day5:activity:11",
+      "activity_name": "Family Movie Time",
+      "activity_type": "entertainment",
+      "room": "Living Room",
+      "sequence_group": "day5",
+      "time_slot": "afternoon",
+      "start_time": "15:16",
+      "end_time": "17:08",
+      "duration_min": 111.6,
+      "event_names": [
+        "Setting up for movie time",
+        "Watching the movie",
+        "Cleaning up after movie time"
+      ],
+      "event_types": [
+        "preparation",
+        "entertainment",
+        "organization"
+      ]
+    },
+    {
+      "activity_id": "day5:activity:12",
+      "activity_name": "Baking Cookies",
+      "activity_type": "family",
+      "room": "Kitchen",
+      "sequence_group": "day5",
+      "time_slot": "afternoon",
+      "start_time": "17:08",
+      "end_time": "17:58",
+      "duration_min": 50.6,
+      "event_names": [
+        "Gathering ingredients for cookies",
+        "Mixing ingredients",
+        "Shaping and baking cookies"
+      ],
+      "event_types": [
+        "preparation",
+        "cooking"
+      ]
+    },
+    {
+      "activity_id": "day5:activity:13",
+      "activity_name": "Setting and Clearing Dinner Table",
+      "activity_type": "chores",
+      "room": "Living Room 1",
+      "sequence_group": "day5",
+      "time_slot": "afternoon",
+      "start_time": "17:58",
+      "end_time": "18:23",
+      "duration_min": 24.6,
+      "event_names": [
+        "Setting the dining table",
+        "Clearing the dining table"
+      ],
+      "event_types": [
+        "chores"
+      ]
+    },
+    {
+      "activity_id": "day5:activity:14",
+      "activity_name": "Dinner",
+      "activity_type": "family",
+      "room": "Living Room 1",
+      "sequence_group": "day5",
+      "time_slot": "evening",
+      "start_time": "18:23",
+      "end_time": "18:52",
+      "duration_min": 29.1,
+      "event_names": [
+        "Having dinner with family"
+      ],
+      "event_types": [
+        "family"
+      ]
+    },
+    {
+      "activity_id": "day5:activity:15",
+      "activity_name": "Evening Bath",
+      "activity_type": "self-care",
+      "room": "Bathroom",
+      "sequence_group": "day5",
+      "time_slot": "evening",
+      "start_time": "18:52",
+      "end_time": "19:49",
+      "duration_min": 57.0,
+      "event_names": [
+        "Preparing for bath",
+        "Taking a bath",
+        "Drying off and tidying up"
+      ],
+      "event_types": [
+        "self-care"
+      ]
+    },
+    {
+      "activity_id": "day5:activity:16",
+      "activity_name": "Bedtime Reading",
+      "activity_type": "leisure",
+      "room": "Secondary Bedroom",
+      "sequence_group": "day5",
+      "time_slot": "evening",
+      "start_time": "19:49",
+      "end_time": "20:47",
+      "duration_min": 58.2,
+      "event_names": [
+        "Selecting a graphic novel",
+        "Reading in bed"
+      ],
+      "event_types": [
+        "leisure"
+      ]
+    },
+    {
+      "activity_id": "day5:activity:17",
+      "activity_name": "Sleep",
+      "activity_type": "rest",
+      "room": "Secondary Bedroom",
+      "sequence_group": "day5",
+      "time_slot": "evening",
+      "start_time": "20:47",
+      "end_time": "05:17",
+      "duration_min": 510.0,
+      "event_names": [
+        "Getting into bed",
+        "Sleeping"
+      ],
+      "event_types": [
+        "rest"
+      ]
     }
   ],
   "transition_matrix": {
-    "Wake up and read→Wake up and read": 1,
-    "Wake up and read→Wake Up and Freshen Up": 1,
-    "Wake Up and Freshen Up→Waking up and reading": 1,
-    "Waking up and reading→Morning Reading": 1,
-    "Morning Reading→Morning Reading": 1,
-    "Morning Reading→Breakfast preparation and eating": 1,
-    "Breakfast preparation and eating→Preparing Breakfast": 1,
-    "Preparing Breakfast→Breakfast preparation and eating": 1,
-    "Breakfast preparation and eating→Breakfast preparation and eating": 1,
-    "Breakfast preparation and eating→Breakfast": 1,
-    "Breakfast→Jogging on the treadmill": 1,
-    "Jogging on the treadmill→Breakfast Preparation and Eating": 1,
-    "Breakfast Preparation and Eating→Jogging on treadmill": 1,
-    "Jogging on treadmill→Jogging": 1,
-    "Jogging→Sketching and Watercolor Painting": 1,
-    "Sketching and Watercolor Painting→Morning jog on treadmill": 1,
-    "Morning jog on treadmill→Shower and getting ready": 1,
-    "Shower and getting ready→Sketching and painting": 1,
-    "Sketching and painting→Shower and Getting Ready": 1,
-    "Shower and Getting Ready→Sketching and painting": 1,
-    "Sketching and painting→Drawing and sketching": 1,
-    "Drawing and sketching→Sketching": 1,
-    "Sketching→Household Chores": 1,
-    "Household Chores→Family outing to the park": 1,
-    "Family outing to the park→Family outing to the park": 1,
-    "Family outing to the park→Family Picnic": 1,
-    "Family Picnic→Jogging on the Treadmill": 1,
-    "Jogging on the Treadmill→Help with household chores": 1,
+    "Wake up and read→Breakfast preparation and eating": 2,
+    "Lunch preparation and eating→Relaxing bath": 2,
+    "Family movie time→Dinner preparation and eating": 2,
+    "Family outing to the park→Lunch preparation and eating": 2,
+    "Breakfast preparation and eating→Morning jog on treadmill": 1,
+    "Morning jog on treadmill→Sketching and painting": 1,
+    "Sketching and painting→Help with household chores": 1,
     "Help with household chores→Lunch preparation and eating": 1,
-    "Lunch preparation and eating→Baking Cookies": 1,
-    "Baking Cookies→Relaxing bath": 1,
-    "Relaxing bath→Lunch and Cleanup": 1,
-    "Lunch and Cleanup→Lunch preparation and eating": 1,
-    "Lunch preparation and eating→Lunch preparation and eating": 1,
-    "Lunch preparation and eating→Reading time": 1,
-    "Reading time→Tidying up after lunch": 1,
-    "Tidying up after lunch→Preparing Lunch": 1,
-    "Preparing Lunch→Relaxing bath": 1,
-    "Relaxing bath→Visit to the park": 1,
-    "Visit to the park→Relaxing Bath": 1,
-    "Relaxing Bath→Relaxing and daydreaming": 1,
-    "Relaxing and daydreaming→Lunch": 1,
-    "Lunch→Homework and Study": 1,
-    "Homework and Study→Homework and doodling": 1,
-    "Homework and doodling→Homework": 1,
-    "Homework→Homework and doodling": 1,
-    "Homework and doodling→Afternoon homework session": 1,
-    "Afternoon homework session→Family Movie Time": 1,
-    "Family Movie Time→Family Movie Time": 1,
-    "Family Movie Time→Movie time with family": 1,
-    "Movie time with family→Baking cookies": 1,
-    "Baking cookies→Family movie time": 1,
-    "Family movie time→Family movie time": 1,
-    "Family movie time→Afternoon Snack": 1,
-    "Afternoon Snack→Baking Cookies": 1,
-    "Baking Cookies→Dinner preparation and eating": 1,
-    "Dinner preparation and eating→Outdoor Sketching": 1,
-    "Outdoor Sketching→Setting and Clearing Dinner Table": 1,
-    "Setting and Clearing Dinner Table→Tidy up dining table": 1,
+    "Relaxing bath→Reading time": 1,
+    "Reading time→Visit to the park": 1,
+    "Visit to the park→Afternoon homework session": 1,
+    "Afternoon homework session→Family movie time": 1,
+    "Dinner preparation and eating→Evening jog on treadmill": 1,
+    "Evening jog on treadmill→Nighttime reading": 1,
+    "Nighttime reading→Sleep": 1,
+    "Breakfast preparation and eating→Jogging on treadmill": 1,
+    "Jogging on treadmill→Sketching and painting": 1,
+    "Sketching and painting→Family outing to the park": 1,
+    "Relaxing bath→Homework and doodling": 1,
+    "Homework and doodling→Movie time with family": 1,
+    "Movie time with family→Dinner preparation and eating": 1,
+    "Dinner preparation and eating→Tidy up dining table": 1,
     "Tidy up dining table→Evening sketching": 1,
-    "Evening sketching→Dinner": 1,
-    "Dinner→Dinner preparation and eating": 1,
-    "Dinner preparation and eating→Dinner preparation and eating": 1,
-    "Dinner preparation and eating→Evening Bath": 1,
-    "Evening Bath→Dinner and Family Time": 1,
-    "Dinner and Family Time→Tidying up after dinner": 1,
-    "Tidying up after dinner→Evening jog on treadmill": 1,
-    "Evening jog on treadmill→Long bath and relaxation": 1,
-    "Long bath and relaxation→Prepare for bed": 1,
-    "Prepare for bed→Bedtime Reading": 1,
-    "Bedtime Reading→Nighttime reading": 1,
-    "Nighttime reading→Evening Reading": 1,
-    "Evening Reading→Reading before sleep": 1,
-    "Reading before sleep→Reading before bed": 1,
-    "Reading before bed→Sleep": 1,
-    "Sleep→Nighttime Routine": 1,
-    "Nighttime Routine→Sleep": 1,
-    "Sleep→Bedtime": 1,
-    "Bedtime→Finishing homework": 1,
-    "Finishing homework→Sleep": 1,
-    "Sleep→Sleeping": 1
+    "Evening sketching→Prepare for bed": 1,
+    "Prepare for bed→Reading before sleep": 1,
+    "Reading before sleep→Sleep": 1,
+    "Wake Up and Freshen Up→Morning Reading": 1,
+    "Morning Reading→Breakfast Preparation and Eating": 1,
+    "Breakfast Preparation and Eating→Sketching and Watercolor Painting": 1,
+    "Sketching and Watercolor Painting→Household Chores": 1,
+    "Household Chores→Jogging on the Treadmill": 1,
+    "Jogging on the Treadmill→Baking Cookies": 1,
+    "Baking Cookies→Lunch and Cleanup": 1,
+    "Lunch and Cleanup→Relaxing Bath": 1,
+    "Relaxing Bath→Homework and Study": 1,
+    "Homework and Study→Family Movie Time": 1,
+    "Family Movie Time→Afternoon Snack": 1,
+    "Afternoon Snack→Outdoor Sketching": 1,
+    "Outdoor Sketching→Dinner and Family Time": 1,
+    "Dinner and Family Time→Evening Reading": 1,
+    "Evening Reading→Nighttime Routine": 1,
+    "Nighttime Routine→Bedtime": 1,
+    "Waking up and reading→Breakfast preparation and eating": 1,
+    "Breakfast preparation and eating→Jogging on the treadmill": 1,
+    "Jogging on the treadmill→Shower and getting ready": 1,
+    "Shower and getting ready→Drawing and sketching": 1,
+    "Drawing and sketching→Family outing to the park": 1,
+    "Lunch preparation and eating→Tidying up after lunch": 1,
+    "Tidying up after lunch→Relaxing and daydreaming": 1,
+    "Relaxing and daydreaming→Homework and doodling": 1,
+    "Homework and doodling→Baking cookies": 1,
+    "Baking cookies→Family movie time": 1,
+    "Dinner preparation and eating→Tidying up after dinner": 1,
+    "Tidying up after dinner→Long bath and relaxation": 1,
+    "Long bath and relaxation→Reading before bed": 1,
+    "Reading before bed→Finishing homework": 1,
+    "Finishing homework→Sleeping": 1,
+    "Morning Reading→Preparing Breakfast": 1,
+    "Preparing Breakfast→Breakfast": 1,
+    "Breakfast→Jogging": 1,
+    "Jogging→Shower and Getting Ready": 1,
+    "Shower and Getting Ready→Sketching": 1,
+    "Sketching→Family Picnic": 1,
+    "Family Picnic→Preparing Lunch": 1,
+    "Preparing Lunch→Lunch": 1,
+    "Lunch→Homework": 1,
+    "Homework→Family Movie Time": 1,
+    "Family Movie Time→Baking Cookies": 1,
+    "Baking Cookies→Setting and Clearing Dinner Table": 1,
+    "Setting and Clearing Dinner Table→Dinner": 1,
+    "Dinner→Evening Bath": 1,
+    "Evening Bath→Bedtime Reading": 1,
+    "Bedtime Reading→Sleep": 1
   },
   "time_slot_patterns": {
     "morning": {
@@ -1645,56 +1719,56 @@
         "Personal": 4,
         "Household": 4,
         "Exercise": 4,
-        "Leisure": 2,
-        "family": 2,
         "Meal": 2,
+        "Leisure": 2,
         "Creative": 2,
+        "family": 2,
+        "Artistic": 1,
+        "Hobby": 1,
+        "Outing": 1,
         "Personal Care": 1,
+        "Chores": 1,
+        "Cooking": 1,
         "leisure": 1,
         "exercise": 1,
-        "Hobby": 1,
         "self-care": 1,
-        "Artistic": 1,
         "creative": 1,
-        "Chores": 1,
-        "Outing": 1,
-        "outing": 1,
-        "Cooking": 1
+        "outing": 1
       },
       "rooms": {
         "Secondary Bedroom": 10,
         "Living Room 1": 8,
         "Living Room": 5,
-        "Bathroom": 3,
         "outdoor": 3,
+        "Bathroom": 3,
         "Kitchen": 2
       },
       "activities": {
         "Breakfast preparation and eating": 3,
         "Wake up and read": 2,
-        "Morning Reading": 2,
         "Sketching and painting": 2,
         "Family outing to the park": 2,
-        "Wake Up and Freshen Up": 1,
-        "Waking up and reading": 1,
-        "Preparing Breakfast": 1,
-        "Breakfast": 1,
-        "Jogging on the treadmill": 1,
-        "Breakfast Preparation and Eating": 1,
-        "Jogging on treadmill": 1,
-        "Jogging": 1,
-        "Sketching and Watercolor Painting": 1,
+        "Morning Reading": 2,
         "Morning jog on treadmill": 1,
-        "Shower and getting ready": 1,
-        "Shower and Getting Ready": 1,
-        "Drawing and sketching": 1,
-        "Sketching": 1,
-        "Household Chores": 1,
-        "Family Picnic": 1,
-        "Jogging on the Treadmill": 1,
         "Help with household chores": 1,
         "Lunch preparation and eating": 1,
-        "Baking Cookies": 1
+        "Jogging on treadmill": 1,
+        "Wake Up and Freshen Up": 1,
+        "Breakfast Preparation and Eating": 1,
+        "Sketching and Watercolor Painting": 1,
+        "Household Chores": 1,
+        "Jogging on the Treadmill": 1,
+        "Baking Cookies": 1,
+        "Waking up and reading": 1,
+        "Jogging on the treadmill": 1,
+        "Shower and getting ready": 1,
+        "Drawing and sketching": 1,
+        "Preparing Breakfast": 1,
+        "Breakfast": 1,
+        "Jogging": 1,
+        "Shower and Getting Ready": 1,
+        "Sketching": 1,
+        "Family Picnic": 1
       }
     },
     "noon": {
@@ -1713,36 +1787,36 @@
         "Secondary Bedroom": 6,
         "Living Room 1": 5,
         "Bathroom": 3,
-        "Kitchen": 1,
-        "outdoor": 1
+        "outdoor": 1,
+        "Kitchen": 1
       },
       "activities": {
         "Relaxing bath": 2,
         "Lunch preparation and eating": 2,
         "Homework and doodling": 2,
-        "Lunch and Cleanup": 1,
         "Reading time": 1,
-        "Tidying up after lunch": 1,
-        "Preparing Lunch": 1,
         "Visit to the park": 1,
+        "Lunch and Cleanup": 1,
         "Relaxing Bath": 1,
-        "Relaxing and daydreaming": 1,
-        "Lunch": 1,
         "Homework and Study": 1,
+        "Tidying up after lunch": 1,
+        "Relaxing and daydreaming": 1,
+        "Preparing Lunch": 1,
+        "Lunch": 1,
         "Homework": 1
       }
     },
     "afternoon": {
       "activity_types": {
-        "Leisure": 2,
         "Entertainment": 2,
-        "Creative": 2,
         "Meal": 2,
+        "Leisure": 2,
+        "Creative": 2,
         "Academic": 1,
+        "Chore": 1,
         "entertainment": 1,
         "family": 1,
-        "chores": 1,
-        "Chore": 1
+        "chores": 1
       },
       "rooms": {
         "Living Room": 5,
@@ -1752,17 +1826,17 @@
         "outdoor": 1
       },
       "activities": {
-        "Family Movie Time": 2,
         "Family movie time": 2,
+        "Family Movie Time": 2,
         "Afternoon homework session": 1,
         "Movie time with family": 1,
-        "Baking cookies": 1,
-        "Afternoon Snack": 1,
-        "Baking Cookies": 1,
         "Dinner preparation and eating": 1,
+        "Tidy up dining table": 1,
+        "Afternoon Snack": 1,
         "Outdoor Sketching": 1,
-        "Setting and Clearing Dinner Table": 1,
-        "Tidy up dining table": 1
+        "Baking cookies": 1,
+        "Baking Cookies": 1,
+        "Setting and Clearing Dinner Table": 1
       }
     },
     "evening": {
@@ -1770,17 +1844,17 @@
         "Personal": 5,
         "Household": 3,
         "Rest": 2,
+        "Exercise": 1,
         "Hobby": 1,
+        "Meal": 1,
+        "Leisure": 1,
+        "Personal Care": 1,
+        "Relaxation": 1,
+        "Study": 1,
         "family": 1,
         "self-care": 1,
-        "Meal": 1,
-        "Exercise": 1,
         "leisure": 1,
-        "Leisure": 1,
-        "Relaxation": 1,
-        "Personal Care": 1,
-        "rest": 1,
-        "Study": 1
+        "rest": 1
       },
       "rooms": {
         "Secondary Bedroom": 11,
@@ -1791,22 +1865,22 @@
       "activities": {
         "Sleep": 3,
         "Dinner preparation and eating": 2,
-        "Evening sketching": 1,
-        "Dinner": 1,
-        "Evening Bath": 1,
-        "Dinner and Family Time": 1,
-        "Tidying up after dinner": 1,
         "Evening jog on treadmill": 1,
-        "Long bath and relaxation": 1,
-        "Prepare for bed": 1,
-        "Bedtime Reading": 1,
         "Nighttime reading": 1,
-        "Evening Reading": 1,
+        "Evening sketching": 1,
+        "Prepare for bed": 1,
         "Reading before sleep": 1,
-        "Reading before bed": 1,
+        "Dinner and Family Time": 1,
+        "Evening Reading": 1,
         "Nighttime Routine": 1,
         "Bedtime": 1,
-        "Finishing homework": 1
+        "Tidying up after dinner": 1,
+        "Long bath and relaxation": 1,
+        "Reading before bed": 1,
+        "Finishing homework": 1,
+        "Dinner": 1,
+        "Evening Bath": 1,
+        "Bedtime Reading": 1
       }
     },
     "night": {
@@ -1822,38 +1896,38 @@
     }
   },
   "common_trigrams": {
-    "Wake up and read → Wake up and read → Wake Up and Freshen Up": 1,
-    "Wake up and read → Wake Up and Freshen Up → Waking up and reading": 1,
-    "Wake Up and Freshen Up → Waking up and reading → Morning Reading": 1,
-    "Waking up and reading → Morning Reading → Morning Reading": 1,
-    "Morning Reading → Morning Reading → Breakfast preparation and eating": 1,
-    "Morning Reading → Breakfast preparation and eating → Preparing Breakfast": 1,
-    "Breakfast preparation and eating → Preparing Breakfast → Breakfast preparation and eating": 1,
-    "Preparing Breakfast → Breakfast preparation and eating → Breakfast preparation and eating": 1,
-    "Breakfast preparation and eating → Breakfast preparation and eating → Breakfast": 1,
-    "Breakfast preparation and eating → Breakfast → Jogging on the treadmill": 1,
-    "Breakfast → Jogging on the treadmill → Breakfast Preparation and Eating": 1,
-    "Jogging on the treadmill → Breakfast Preparation and Eating → Jogging on treadmill": 1,
-    "Breakfast Preparation and Eating → Jogging on treadmill → Jogging": 1,
-    "Jogging on treadmill → Jogging → Sketching and Watercolor Painting": 1,
-    "Jogging → Sketching and Watercolor Painting → Morning jog on treadmill": 1
+    "Wake up and read → Breakfast preparation and eating → Morning jog on treadmill": 1,
+    "Breakfast preparation and eating → Morning jog on treadmill → Sketching and painting": 1,
+    "Morning jog on treadmill → Sketching and painting → Help with household chores": 1,
+    "Sketching and painting → Help with household chores → Lunch preparation and eating": 1,
+    "Help with household chores → Lunch preparation and eating → Relaxing bath": 1,
+    "Lunch preparation and eating → Relaxing bath → Reading time": 1,
+    "Relaxing bath → Reading time → Visit to the park": 1,
+    "Reading time → Visit to the park → Afternoon homework session": 1,
+    "Visit to the park → Afternoon homework session → Family movie time": 1,
+    "Afternoon homework session → Family movie time → Dinner preparation and eating": 1,
+    "Family movie time → Dinner preparation and eating → Evening jog on treadmill": 1,
+    "Dinner preparation and eating → Evening jog on treadmill → Nighttime reading": 1,
+    "Evening jog on treadmill → Nighttime reading → Sleep": 1,
+    "Wake up and read → Breakfast preparation and eating → Jogging on treadmill": 1,
+    "Breakfast preparation and eating → Jogging on treadmill → Sketching and painting": 1
   },
   "common_bigrams": {
-    "Wake up and read → Wake up and read": 1,
-    "Wake up and read → Wake Up and Freshen Up": 1,
-    "Wake Up and Freshen Up → Waking up and reading": 1,
-    "Waking up and reading → Morning Reading": 1,
-    "Morning Reading → Morning Reading": 1,
-    "Morning Reading → Breakfast preparation and eating": 1,
-    "Breakfast preparation and eating → Preparing Breakfast": 1,
-    "Preparing Breakfast → Breakfast preparation and eating": 1,
-    "Breakfast preparation and eating → Breakfast preparation and eating": 1,
-    "Breakfast preparation and eating → Breakfast": 1,
-    "Breakfast → Jogging on the treadmill": 1,
-    "Jogging on the treadmill → Breakfast Preparation and Eating": 1,
-    "Breakfast Preparation and Eating → Jogging on treadmill": 1,
-    "Jogging on treadmill → Jogging": 1,
-    "Jogging → Sketching and Watercolor Painting": 1
+    "Wake up and read → Breakfast preparation and eating": 2,
+    "Lunch preparation and eating → Relaxing bath": 2,
+    "Family movie time → Dinner preparation and eating": 2,
+    "Family outing to the park → Lunch preparation and eating": 2,
+    "Breakfast preparation and eating → Morning jog on treadmill": 1,
+    "Morning jog on treadmill → Sketching and painting": 1,
+    "Sketching and painting → Help with household chores": 1,
+    "Help with household chores → Lunch preparation and eating": 1,
+    "Relaxing bath → Reading time": 1,
+    "Reading time → Visit to the park": 1,
+    "Visit to the park → Afternoon homework session": 1,
+    "Afternoon homework session → Family movie time": 1,
+    "Dinner preparation and eating → Evening jog on treadmill": 1,
+    "Evening jog on treadmill → Nighttime reading": 1,
+    "Nighttime reading → Sleep": 1
   },
   "room_usage": {
     "Secondary Bedroom": {
@@ -1863,15 +1937,15 @@
         "Personal": 7,
         "Study": 4,
         "Rest": 3,
-        "leisure": 2,
+        "Hobby": 2,
         "Leisure": 2,
         "Creative": 2,
-        "Hobby": 2,
         "Relaxation": 2,
+        "leisure": 2,
         "Artistic": 1,
+        "Academic": 1,
         "creative": 1,
         "study": 1,
-        "Academic": 1,
         "rest": 1
       }
     },
@@ -1882,9 +1956,9 @@
         "Household": 9,
         "Meal": 7,
         "family": 3,
+        "Chore": 1,
         "Chores": 1,
-        "chores": 1,
-        "Chore": 1
+        "chores": 1
       }
     },
     "Living Room": {
@@ -1892,8 +1966,8 @@
       "visit_count": 11,
       "activity_types": {
         "Exercise": 5,
-        "Leisure": 2,
         "Entertainment": 2,
+        "Leisure": 2,
         "exercise": 1,
         "entertainment": 1
       }
@@ -1902,11 +1976,11 @@
       "total_duration_min": 596.2,
       "visit_count": 5,
       "activity_types": {
-        "Leisure": 1,
-        "Outing": 1,
-        "outing": 1,
         "Outdoor": 1,
-        "Creative": 1
+        "Outing": 1,
+        "Creative": 1,
+        "Leisure": 1,
+        "outing": 1
       }
     },
     "Bathroom": {
@@ -1942,8 +2016,8 @@
     "family": 29.6,
     "outing": 149.1,
     "Exercise": 29.0,
-    "Outing": 119.1,
     "Outdoor": 119.1,
+    "Outing": 119.1,
     "Academic": 118.7,
     "Artistic": 118.3,
     "study": 113.1,

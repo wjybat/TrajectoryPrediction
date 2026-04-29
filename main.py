@@ -25,7 +25,7 @@ import os
 from pathlib import Path
 
 import config
-from pipeline.data_loader import discover_simulation_files, load_dataset
+from pipeline.data_loader import discover_simulation_files, get_same_group_history, load_dataset
 from pipeline.pattern_miner import build_pattern_report, save_pattern_report
 from pipeline.habit_summarizer import generate_habit_profile, format_habit_profile_text
 from pipeline.language_utils import build_observed_label_space
@@ -187,7 +187,7 @@ def run_predict(
     print(f"  End time       : {query_act.end_time.strftime('%H:%M')} ({ts})")
     print(f"  Predicting next {n_steps} activities…")
 
-    # Recent history (activities before query point)
+    # Recent history (same-day activities before query point)
     recent_history = [
         {
             "activity_name": a.name,
@@ -197,7 +197,7 @@ def run_predict(
             "start_time":    a.start_time.strftime("%H:%M"),
             "duration_min":  round(a.duration_minutes, 1),
         }
-        for a in acts[:prediction_index]
+        for a in get_same_group_history(acts, prediction_index)
     ]
 
     current_events = [

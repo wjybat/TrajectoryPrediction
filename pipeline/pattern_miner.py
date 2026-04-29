@@ -11,7 +11,7 @@ import json
 from collections import Counter, defaultdict
 from typing import Dict, List
 
-from pipeline.data_loader import SimulationData
+from pipeline.data_loader import SimulationData, get_activity_sequence_group
 from pipeline.time_utils import get_time_slot
 
 
@@ -25,6 +25,7 @@ def _activity_sequence(data: SimulationData) -> List[Dict]:
             "activity_name": act.name,
             "activity_type": act.activity_type,
             "room":          act.room,
+            "sequence_group": get_activity_sequence_group(act.activity_id, act.start_time),
             "time_slot":     get_time_slot(act.start_time),
             "start_time":    act.start_time.strftime("%H:%M"),
             "end_time":      act.end_time.strftime("%H:%M"),
@@ -42,6 +43,8 @@ def _transition_matrix(seq: List[Dict]) -> Dict[str, int]:
     """Bigram (A → B) transition counts, serialised as 'A→B' strings."""
     counts: Counter = Counter()
     for i in range(len(seq) - 1):
+        if seq[i]["sequence_group"] != seq[i + 1]["sequence_group"]:
+            continue
         key = f"{seq[i]['activity_name']}→{seq[i+1]['activity_name']}"
         counts[key] += 1
     return dict(counts.most_common())
@@ -76,10 +79,12 @@ def _time_slot_patterns(seq: List[Dict]) -> Dict[str, Dict]:
 # ── N-gram sequences ──────────────────────────────────────────────────────────
 
 def _ngram_sequences(seq: List[Dict], n: int = 3) -> Dict[str, int]:
-    names = [s["activity_name"] for s in seq]
     ngrams: Counter = Counter()
-    for i in range(len(names) - n + 1):
-        ngrams[" → ".join(names[i : i + n])] += 1
+    for i in range(len(seq) - n + 1):
+        window = seq[i : i + n]
+        if len({item["sequence_group"] for item in window}) != 1:
+            continue
+        ngrams[" → ".join(item["activity_name"] for item in window)] += 1
     return dict(ngrams.most_common(15))
 
 

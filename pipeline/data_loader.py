@@ -48,6 +48,19 @@ def _parse_activity_room(activity_raw: Dict) -> str:
     return ""
 
 
+def get_activity_sequence_group(
+    activity_id: str,
+    start_time: Optional[datetime] = None,
+) -> str:
+    """Resolve the logical day/session key used for within-day sequence analysis."""
+    prefix, separator, _ = activity_id.partition(":activity:")
+    if separator:
+        return prefix
+    if start_time is not None:
+        return start_time.date().isoformat()
+    return ""
+
+
 # ── Dataclasses ───────────────────────────────────────────────────────────────
 
 @dataclass
@@ -141,6 +154,53 @@ class SimulationData:
     trajectories_flat: List[TrajectorySegment] = field(default_factory=list)
 
 
+def get_same_group_history(activities: List[Activity], query_index: int) -> List[Activity]:
+    """Return only the activities before query_index that belong to the same day/session."""
+    if query_index <= 0 or query_index >= len(activities):
+        return []
+
+    query_activity = activities[query_index]
+    query_group = get_activity_sequence_group(
+        query_activity.activity_id,
+        query_activity.start_time,
+    )
+
+    start_index = query_index
+    for i in range(query_index - 1, -1, -1):
+        activity = activities[i]
+        if get_activity_sequence_group(activity.activity_id, activity.start_time) != query_group:
+            break
+        start_index = i
+
+    return activities[start_index:query_index]
+
+
+def get_same_group_future(
+    activities: List[Activity],
+    start_index: int,
+    max_steps: Optional[int] = None,
+) -> List[Activity]:
+    """Return only the future activities from start_index that stay in the same day/session."""
+    if start_index < 0 or start_index >= len(activities):
+        return []
+
+    start_activity = activities[start_index]
+    start_group = get_activity_sequence_group(
+        start_activity.activity_id,
+        start_activity.start_time,
+    )
+
+    future: List[Activity] = []
+    for activity in activities[start_index:]:
+        if get_activity_sequence_group(activity.activity_id, activity.start_time) != start_group:
+            break
+        future.append(activity)
+        if max_steps is not None and len(future) >= max_steps:
+            break
+
+    return future
+
+
 def _natural_sort_key(path: Path) -> List[object]:
     """Sort filenames like day2.json before day10.json."""
     parts = re.split(r"(\d+)", path.stem)
@@ -210,7 +270,7 @@ def _prefix_simulation_ids(data: SimulationData, prefix: str) -> SimulationData:
 
 
 def _merge_simulations(dataset_name: str, files: List[Path]) -> SimulationData:
-    """Merge multiple day JSON files into one time-sorted SimulationData object."""
+    """Merge multiple day JSON files while preserving per-file chronological order."""
     activities: List[Activity] = []
     events_flat: List[Event] = []
     action_steps_flat: List[ActionStep] = []
@@ -231,10 +291,6 @@ def _merge_simulations(dataset_name: str, files: List[Path]) -> SimulationData:
         events_flat.extend(simulation.events_flat)
         action_steps_flat.extend(simulation.action_steps_flat)
         trajectories_flat.extend(simulation.trajectories_flat)
-
-    activities.sort(key=lambda act: act.start_time)
-    events_flat.sort(key=lambda ev: ev.start_time)
-    action_steps_flat.sort(key=lambda step: step.start_time)
 
     return SimulationData(
         simulation_id=f"merged::{dataset_name}",

@@ -32,7 +32,7 @@ from typing import Dict, List, Optional, Tuple
 from openai import OpenAI
 
 import config
-from pipeline.data_loader import Activity, Event, SimulationData
+from pipeline.data_loader import Activity, Event, SimulationData, get_activity_sequence_group
 from pipeline.language_utils import detect_language_from_texts
 from pipeline.time_utils import get_time_slot
 
@@ -354,28 +354,41 @@ class TrajectoryRetriever:
 
         for i, act in enumerate(acts):
             activity_summary = self._summarise_activity(act)
+            sequence_group = get_activity_sequence_group(act.activity_id, act.start_time)
             ts = activity_summary["time_slot"]
             fvec = _encode(act.activity_type, act.room, ts)
             ev_summaries = self._summarise_events(act.events)
-            history_window = [
-                self._summarise_activity(prev)
-                for prev in acts[max(0, i - self.history_window): i]
-            ]
+            history_window: List[Dict] = []
+            if self.history_window > 0:
+                history_items: List[Dict] = []
+                for j in range(i - 1, -1, -1):
+                    prev = acts[j]
+                    if get_activity_sequence_group(prev.activity_id, prev.start_time) != sequence_group:
+                        break
+                    history_items.append(self._summarise_activity(prev))
+                    if len(history_items) >= self.history_window:
+                        break
+                history_window = list(reversed(history_items))
             trajectory_summary = self._summarise_trajectory(act)
 
             # Following trajectory: next 3 activities with their events
             following: List[Dict] = []
-            for j in range(i + 1, min(i + 4, len(acts))):
+            for j in range(i + 1, len(acts)):
                 f_act = acts[j]
+                if get_activity_sequence_group(f_act.activity_id, f_act.start_time) != sequence_group:
+                    break
                 f_summary = self._summarise_activity(f_act)
                 f_evs = self._summarise_events(f_act.events)
                 following.append({
                     **f_summary,
                     "events":         f_evs,
                 })
+                if len(following) >= 3:
+                    break
 
             entry = {
                 "activity_id": act.activity_id,
+                "sequence_group": sequence_group,
                 **activity_summary,
                 "events": ev_summaries,
                 "event_names": [ev["name"] for ev in ev_summaries],
@@ -404,7 +417,10 @@ class TrajectoryRetriever:
         events: Optional[List[Dict]] = None,
     ) -> Dict:
         base = self._index_by_id.get(query_activity_id, {}) if query_activity_id else {}
-        history_items = recent_history if recent_history is not None else base.get("history_window", [])
+        if query_activity_id and base:
+            history_items = base.get("history_window", [])
+        else:
+            history_items = recent_history if recent_history is not None else base.get("history_window", [])
         history_window = [
             _normalise_history_item(item)
             for item in history_items[-self.history_window:]
@@ -423,6 +439,10 @@ class TrajectoryRetriever:
 
         query = {
             "activity_id": query_activity_id or "",
+            "sequence_group": base.get(
+                "sequence_group",
+                get_activity_sequence_group(query_activity_id or ""),
+            ),
             "activity_name": activity_name or base.get("activity_name", ""),
             "activity_type": activity_type or base.get("activity_type", ""),
             "room": room or base.get("room", ""),

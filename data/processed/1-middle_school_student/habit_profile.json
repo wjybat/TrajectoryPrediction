@@ -1,48 +1,50 @@
 {
-  "overall_description": "The resident maintains a disciplined daily routine balancing academic work, creative hobbies, and family interaction. Significant time is allocated to self-care through regular exercise and bathing, alongside extensive periods of rest and sleep. Home activities center around the Secondary Bedroom for work and art, while communal spaces host meals and entertainment.",
+  "overall_description": "The resident maintains a highly structured daily routine balancing creative pursuits, physical exercise, and academic responsibilities. There is a strong emphasis on family interaction during meals and leisure time, alongside dedicated periods for solitude and rest. This pattern indicates a disciplined lifestyle with clear boundaries between productive work and relaxation.",
   "morning_habits": [
     "Wake up and read",
     "Breakfast preparation and eating",
-    "Jogging on the treadmill",
-    "Sketching and Watercolor Painting"
+    "Morning jog on treadmill",
+    "Sketching and painting"
   ],
   "noon_habits": [
     "Lunch preparation and eating",
     "Relaxing bath",
-    "Homework and Study"
+    "Visit to the park",
+    "Afternoon homework session"
   ],
   "afternoon_habits": [
-    "Family Movie Time",
-    "Baking Cookies",
+    "Afternoon homework session",
+    "Family movie time",
     "Dinner preparation and eating",
-    "Outdoor Sketching"
+    "Baking Cookies"
   ],
   "evening_habits": [
-    "Evening Bath",
-    "Reading before sleep",
-    "Evening jog on treadmill",
-    "Dinner"
+    "Dinner preparation and eating",
+    "Nighttime reading",
+    "Sleep",
+    "Evening jog on treadmill"
   ],
   "night_habits": [
     "Sleeping"
   ],
   "common_sequences": [
-    "Wake up and read → Wake Up and Freshen Up",
-    "Waking up and reading → Morning Reading",
-    "Morning Reading → Breakfast preparation and eating",
-    "Breakfast preparation and eating → Breakfast"
+    "Wake up and read → Breakfast preparation and eating → Morning jog on treadmill",
+    "Sketching and painting → Help with household chores → Lunch preparation and eating",
+    "Afternoon homework session → Family movie time → Dinner preparation and eating",
+    "Lunch preparation and eating → Relaxing bath → Reading time"
   ],
   "room_preferences": {
-    "Secondary Bedroom": "Primary zone for sleep, study, and artistic creation",
-    "Living Room 1": "Main area for dining and household management",
-    "Living Room": "Dedicated space for physical exercise and media consumption",
-    "Bathroom": "Facility for personal hygiene and relaxation routines"
+    "Secondary Bedroom": "Primary location for sleeping, studying, and artistic work",
+    "Living Room 1": "Main area for dining and household tasks",
+    "Living Room": "Used for exercise equipment and family entertainment",
+    "Bathroom": "Dedicated space for bathing and personal grooming"
   },
   "activity_type_summary": {
-    "Rest": "Consumes the majority of daily time through extended sleep cycles",
-    "Study": "Reflects consistent academic engagement during midday hours",
-    "Creative": "Indicates frequent artistic output via sketching and painting",
-    "Meal": "Marks regular scheduled nutrition breaks throughout the day"
+    "Rest": "Occupies the largest portion of the daily schedule during nighttime hours",
+    "Creative": "Frequent engagement in drawing and painting activities",
+    "Meal": "Regular consumption of food prepared and eaten in the home",
+    "Study": "Consistent blocks of time allocated for homework and reading",
+    "Exercise": "Daily physical activity performed primarily on the treadmill"
   },
   "simulation_id": "merged::1-middle_school_student",
   "_source_language": "en",

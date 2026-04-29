@@ -81,7 +81,15 @@ data/raw/
    └─ 1陈雅琴-38岁-女性-全职太太-1_no_style-0abaac80.json
 ```
 
-当 `--data` 指向一个目录时，`data_loader.py` 会读取该目录下的所有 JSON 文件，按自然顺序排序，并合并为一个时间排序后的数据集。合并时会自动为 `activity_id / event_id / action_step_id / trajectory_id` 添加文件名前缀，以避免多天数据之间的 ID 冲突。
+当 `--data` 指向一个目录时，`data_loader.py` 会读取该目录下的所有 JSON 文件，按自然顺序排序，并按文件顺序合并为一个多天数据集。合并时会自动为 `activity_id / event_id / action_step_id / trajectory_id` 添加文件名前缀，以避免多天数据之间的 ID 冲突。
+
+对于多天数据，项目当前把“连续活动”的定义限制在同一天 / 同一个原始文件内部：
+
+- 不会把不同天但时钟时间相近的活动重新全局混排
+- 跨天边界上的两个活动不视为连续活动
+- `pattern_miner.py` 的 transition / n-gram 统计只在同一天内计算
+- `retriever.py` 的 `history_window` / `following_seq` 只在同一天内截取
+- `predictor.py` 接收的 `recent_history` 也只保留当前查询点所在当天的历史
 
 单个 JSON 内部仍然假设具有如下层级：
 
@@ -447,7 +455,7 @@ python main.py --mode eval --retrieval-mode hybrid --history-window 3
 
 作用：把以下三类信息拼接为 prompt 并调用 LLM：
 
-1. 当前查询状态 + 当前查询最近历史摘要
+1. 当前查询状态 + 当前查询当天最近历史摘要
 2. 用户习惯画像
 3. 历史相似轨迹样例（few-shot）
 
@@ -472,9 +480,14 @@ python main.py --mode eval --retrieval-mode hybrid --history-window 3
 
 - 取一个历史活动位置 `i` 作为当前查询点
 - 用 `activities[i]` 作为当前活动
-- 用 `activities[i+1 : i+n_steps]` 作为真实未来
+- 只在同一天内部截取后续 `n_steps` 个活动作为真实未来
 - 调用完整的 Phase 3 流程得到预测结果
 - 将预测与真实结果逐步对比
+
+为避免日边界处出现“历史或未来被截短”的样本，评估采样还会额外要求：
+
+- 查询点之前至少有 `min_history` 个同一天历史活动
+- 查询点之后至少有 `n_steps` 个同一天真实未来活动
 
 当前评估指标包括：
 
